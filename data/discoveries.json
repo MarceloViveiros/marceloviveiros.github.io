@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T04:47:49.022432+00:00",
+  "updatedAt": "2026-11-28T19:00:40.601302+00:00",
   "triage": {
     "ruleVersion": "documentary-v2",
     "reviewed": 20,
@@ -9,6 +9,20 @@
     "outOfScope": 0
   },
   "projects": [
+    {
+      "repository": "GamebreakerDev/Gamebreaker",
+      "github": "https://github.com/GamebreakerDev/Gamebreaker",
+      "stars": 2,
+      "checkedAt": "2026-11-28T19:02:39.359287+00:00",
+      "evidenceUrl": "https://github.com/GamebreakerDev/Gamebreaker/blob/8611869b7c6059ede399646bbd3c56e11876420b/README.md"
+    },
+    {
+      "repository": "yassinsolim/mw3-recomp",
+      "github": "https://github.com/yassinsolim/mw3-recomp",
+      "stars": 25,
+      "checkedAt": "2026-11-28T19:02:29.120533+00:00",
+      "evidenceUrl": "https://github.com/yassinsolim/mw3-recomp/blob/81f61c1c3dc70746ea5100569f95ec5797625c7b/README.md"
+    },
     {
       "repository": "danielalves96/gow-pc-port",
       "github": "https://github.com/danielalves96/gow-pc-port",
@@ -344,20 +358,6 @@
       "stars": 0,
       "checkedAt": "2026-11-22T18:35:33.703930+00:00",
       "evidenceUrl": "https://github.com/CaiusCodes/MechAssault-Xbox-PC-Recomp/blob/d012c1536c686db027a3cedec6d2a3675b7540aa/README.md"
-    },
-    {
-      "repository": "nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo",
-      "github": "https://github.com/nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo",
-      "stars": 20,
-      "checkedAt": "2026-11-22T18:35:24.992905+00:00",
-      "evidenceUrl": "https://github.com/nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo/blob/d140a8f27a762eac5f316cbe9b4e1fb4cfd12ecc/README.md"
-    },
-    {
-      "repository": "bucketcomps/infamous",
-      "github": "https://github.com/bucketcomps/infamous",
-      "stars": 16,
-      "checkedAt": "2026-11-22T03:15:21.887286+00:00",
-      "evidenceUrl": "https://github.com/bucketcomps/infamous/blob/f824d279808b0364bbcd8feaf5e33a3e6e536b75/README.md"
     }
   ]
 }
