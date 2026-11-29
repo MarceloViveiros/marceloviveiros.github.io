@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T19:00:40.601302+00:00",
+  "updatedAt": "2026-11-29T03:48:17.668677+00:00",
   "triage": {
     "ruleVersion": "documentary-v2",
     "reviewed": 20,
@@ -9,6 +9,41 @@
     "outOfScope": 0
   },
   "projects": [
+    {
+      "repository": "TheBozos/Steambot_Chronicles_Recomp",
+      "github": "https://github.com/TheBozos/Steambot_Chronicles_Recomp",
+      "stars": 0,
+      "checkedAt": "2026-11-29T03:50:23.061719+00:00",
+      "evidenceUrl": "https://github.com/TheBozos/Steambot_Chronicles_Recomp/blob/6a95e8250d1312b6e588e5b0e20c3786c4fae566/README.md"
+    },
+    {
+      "repository": "UniversalQuacks/TwilightEclipse",
+      "github": "https://github.com/UniversalQuacks/TwilightEclipse",
+      "stars": 1,
+      "checkedAt": "2026-11-29T03:50:19.897026+00:00",
+      "evidenceUrl": "https://github.com/UniversalQuacks/TwilightEclipse/blob/0672a14c1931b77860e624bd9009e8630ff789a8/README.md"
+    },
+    {
+      "repository": "ohackercego/fate-UC-recomp",
+      "github": "https://github.com/ohackercego/fate-UC-recomp",
+      "stars": 1,
+      "checkedAt": "2026-11-29T03:50:18.631893+00:00",
+      "evidenceUrl": "https://github.com/ohackercego/fate-UC-recomp/blob/62e266571e6af07df5f905f996b8e52c172c9fb8/README.md"
+    },
+    {
+      "repository": "coasterpop/Project-GeoFortress",
+      "github": "https://github.com/coasterpop/Project-GeoFortress",
+      "stars": 3,
+      "checkedAt": "2026-11-29T03:50:16.483715+00:00",
+      "evidenceUrl": "https://github.com/coasterpop/Project-GeoFortress/blob/0b5e0b172fec63618210595d92db4fd860c6e68b/README.md"
+    },
+    {
+      "repository": "Arboff/GoW2-Recomp",
+      "github": "https://github.com/Arboff/GoW2-Recomp",
+      "stars": 3,
+      "checkedAt": "2026-11-29T03:50:15.391897+00:00",
+      "evidenceUrl": "https://github.com/Arboff/GoW2-Recomp/blob/48a41c4f1e8805ac81de8bc18f451524e3c39f37/README.md"
+    },
     {
       "repository": "GamebreakerDev/Gamebreaker",
       "github": "https://github.com/GamebreakerDev/Gamebreaker",
@@ -323,41 +358,6 @@
       "stars": 87,
       "checkedAt": "2026-11-22T18:35:40.884918+00:00",
       "evidenceUrl": "https://github.com/Flippage/gears-of-war-3-recomp/blob/81076705bb35e1ae18641af5425bf30f8c310259/README.md"
-    },
-    {
-      "repository": "saulob/marvel-ultimate-alliance-bundle-recompiled",
-      "github": "https://github.com/saulob/marvel-ultimate-alliance-bundle-recompiled",
-      "stars": 113,
-      "checkedAt": "2026-11-22T18:35:39.999393+00:00",
-      "evidenceUrl": "https://github.com/saulob/marvel-ultimate-alliance-bundle-recompiled/blob/9a081ed6cbeb03aa0e227c10e97e504c51efd725/README.md"
-    },
-    {
-      "repository": "NoRain211/doa2u-re",
-      "github": "https://github.com/NoRain211/doa2u-re",
-      "stars": 130,
-      "checkedAt": "2026-11-22T18:35:38.960425+00:00",
-      "evidenceUrl": "https://github.com/NoRain211/doa2u-re/blob/f60f8aef2c70461678bc0c1152a5648d1894817a/README.md"
-    },
-    {
-      "repository": "MysteriousAeon/rayman3-hd-recompiled",
-      "github": "https://github.com/MysteriousAeon/rayman3-hd-recompiled",
-      "stars": 94,
-      "checkedAt": "2026-11-22T18:35:37.972887+00:00",
-      "evidenceUrl": "https://github.com/MysteriousAeon/rayman3-hd-recompiled/blob/6520006125dd88acc0161675c257dd1cb727272c/README.md"
-    },
-    {
-      "repository": "yanm1103/War_of_the_Monsters_recomp",
-      "github": "https://github.com/yanm1103/War_of_the_Monsters_recomp",
-      "stars": 36,
-      "checkedAt": "2026-11-22T18:35:35.780599+00:00",
-      "evidenceUrl": "https://github.com/yanm1103/War_of_the_Monsters_recomp/blob/64ddee6e250ad9d1da0deb0e4c40b345acad79f8/README.md"
-    },
-    {
-      "repository": "CaiusCodes/MechAssault-Xbox-PC-Recomp",
-      "github": "https://github.com/CaiusCodes/MechAssault-Xbox-PC-Recomp",
-      "stars": 0,
-      "checkedAt": "2026-11-22T18:35:33.703930+00:00",
-      "evidenceUrl": "https://github.com/CaiusCodes/MechAssault-Xbox-PC-Recomp/blob/d012c1536c686db027a3cedec6d2a3675b7540aa/README.md"
     }
   ]
 }
