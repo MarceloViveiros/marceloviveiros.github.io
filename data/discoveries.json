@@ -1,14 +1,49 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T03:48:17.668677+00:00",
+  "updatedAt": "2026-11-29T19:17:56.474766+00:00",
   "triage": {
     "ruleVersion": "documentary-v2",
     "reviewed": 20,
     "added": 0,
-    "pending": 20,
+    "pending": 19,
     "outOfScope": 0
   },
   "projects": [
+    {
+      "repository": "daniel-madrid-07/weeping-of-the-empire",
+      "github": "https://github.com/daniel-madrid-07/weeping-of-the-empire",
+      "stars": 352,
+      "checkedAt": "2026-11-29T19:20:59.552656+00:00",
+      "evidenceUrl": "https://github.com/daniel-madrid-07/weeping-of-the-empire/blob/8c61da913b8a0d905f365d7766c970eee37628c1/README.md"
+    },
+    {
+      "repository": "tsapZ/ImaginatorsRecomp",
+      "github": "https://github.com/tsapZ/ImaginatorsRecomp",
+      "stars": 6,
+      "checkedAt": "2026-11-29T19:20:57.613434+00:00",
+      "evidenceUrl": "https://github.com/tsapZ/ImaginatorsRecomp/blob/868037cfe51b5944dd8e1ab96b526a0f01d7b38d/README.md"
+    },
+    {
+      "repository": "timboat/demons-souls-recomp",
+      "github": "https://github.com/timboat/demons-souls-recomp",
+      "stars": 274,
+      "checkedAt": "2026-11-29T19:20:55.567582+00:00",
+      "evidenceUrl": "https://github.com/timboat/demons-souls-recomp/blob/228cc5547c1aeeea4080878ad0efef0038fe9143/README.md"
+    },
+    {
+      "repository": "SloppyWyn/SRWZ-native",
+      "github": "https://github.com/SloppyWyn/SRWZ-native",
+      "stars": 6,
+      "checkedAt": "2026-11-29T19:20:53.950934+00:00",
+      "evidenceUrl": "https://github.com/SloppyWyn/SRWZ-native/blob/d45c45ed91b3fc1beec685cda0ec2b25ed015869/README.md"
+    },
+    {
+      "repository": "gminustwo/mgs-snakes",
+      "github": "https://github.com/gminustwo/mgs-snakes",
+      "stars": 110,
+      "checkedAt": "2026-11-29T19:20:28.441464+00:00",
+      "evidenceUrl": "https://github.com/gminustwo/mgs-snakes/blob/dec3ecb732a76b2b77bc17a94c5caa2614cb31f8/README.md"
+    },
     {
       "repository": "TheBozos/Steambot_Chronicles_Recomp",
       "github": "https://github.com/TheBozos/Steambot_Chronicles_Recomp",
@@ -323,41 +358,6 @@
       "stars": 9,
       "checkedAt": "2026-11-23T22:45:09.159514+00:00",
       "evidenceUrl": "https://github.com/nacholuver1/Blitz-TheLeague-Recomp/blob/ac25e62e44fbdf96853ebfd66d8c53b8b3def21f/README.md"
-    },
-    {
-      "repository": "otavix010/gow-ascension-pc",
-      "github": "https://github.com/otavix010/gow-ascension-pc",
-      "stars": 113,
-      "checkedAt": "2026-11-23T03:48:46.729777+00:00",
-      "evidenceUrl": "https://github.com/otavix010/gow-ascension-pc/blob/b5e46db30a2c8afbdfa51b6ce8f5e82bb5da3446/README.md"
-    },
-    {
-      "repository": "cxldsakeb/GoW2-nativo-PS2",
-      "github": "https://github.com/cxldsakeb/GoW2-nativo-PS2",
-      "stars": 40,
-      "checkedAt": "2026-11-23T03:48:33.421314+00:00",
-      "evidenceUrl": "https://github.com/cxldsakeb/GoW2-nativo-PS2/blob/5145dad446d2deb9276238e8d646c915bce988fb/README.md"
-    },
-    {
-      "repository": "Aghostinbloom/otogi2-recomp",
-      "github": "https://github.com/Aghostinbloom/otogi2-recomp",
-      "stars": 0,
-      "checkedAt": "2026-11-23T03:48:27.171005+00:00",
-      "evidenceUrl": "https://github.com/Aghostinbloom/otogi2-recomp/blob/69d4521eead3e95da679f3cf5d58ab7d11712b96/README.md"
-    },
-    {
-      "repository": "BigDaddyJRich/hctp-recomp",
-      "github": "https://github.com/BigDaddyJRich/hctp-recomp",
-      "stars": 70,
-      "checkedAt": "2026-11-22T18:35:41.793372+00:00",
-      "evidenceUrl": "https://github.com/BigDaddyJRich/hctp-recomp/blob/8069c4a92c8cb1f66a43d6c83cd5fff37913b2f8/README.md"
-    },
-    {
-      "repository": "Flippage/gears-of-war-3-recomp",
-      "github": "https://github.com/Flippage/gears-of-war-3-recomp",
-      "stars": 87,
-      "checkedAt": "2026-11-22T18:35:40.884918+00:00",
-      "evidenceUrl": "https://github.com/Flippage/gears-of-war-3-recomp/blob/81076705bb35e1ae18641af5425bf30f8c310259/README.md"
     }
   ]
 }
