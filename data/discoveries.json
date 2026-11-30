@@ -1,14 +1,56 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T19:17:56.474766+00:00",
+  "updatedAt": "2026-11-30T04:17:57.872983+00:00",
   "triage": {
     "ruleVersion": "documentary-v2",
     "reviewed": 20,
-    "added": 0,
-    "pending": 19,
+    "added": 1,
+    "pending": 18,
     "outOfScope": 0
   },
   "projects": [
+    {
+      "repository": "Tzeentchnet/KillzoneRecomp-Extended",
+      "github": "https://github.com/Tzeentchnet/KillzoneRecomp-Extended",
+      "stars": 21,
+      "checkedAt": "2026-11-30T04:21:02.265526+00:00",
+      "evidenceUrl": "https://github.com/Tzeentchnet/KillzoneRecomp-Extended/blob/ac422c13036eee8929e158287a960068bda223dd/README.md"
+    },
+    {
+      "repository": "neonoxd/MOHRS-XBERecomp",
+      "github": "https://github.com/neonoxd/MOHRS-XBERecomp",
+      "stars": 31,
+      "checkedAt": "2026-11-30T04:20:56.468029+00:00",
+      "evidenceUrl": "https://github.com/neonoxd/MOHRS-XBERecomp/blob/490a302ef3814876d736e111d20f7e71c354c3e4/README.md"
+    },
+    {
+      "repository": "TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp",
+      "github": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp",
+      "stars": 0,
+      "checkedAt": "2026-11-30T04:20:49.497344+00:00",
+      "evidenceUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp/blob/419a27f5bfc41cd180134c2d8dd2f18d64d1db3f/README.md"
+    },
+    {
+      "repository": "johnatan28/GabrielRecomp",
+      "github": "https://github.com/johnatan28/GabrielRecomp",
+      "stars": 0,
+      "checkedAt": "2026-11-30T04:20:45.672753+00:00",
+      "evidenceUrl": "https://github.com/johnatan28/GabrielRecomp/blob/4dc89eb0146f3f18629c401b05d3ee6293e79581/README.md"
+    },
+    {
+      "repository": "francescodelloro91-bot/ObiWan-PC-Port",
+      "github": "https://github.com/francescodelloro91-bot/ObiWan-PC-Port",
+      "stars": 0,
+      "checkedAt": "2026-11-30T04:20:44.009092+00:00",
+      "evidenceUrl": "https://github.com/francescodelloro91-bot/ObiWan-PC-Port/blob/f222e39a4c273864c84eb5f6ca70e9ac5dc1f5b3/README.md"
+    },
+    {
+      "repository": "williamlavant7-dev/LM2-Recomp",
+      "github": "https://github.com/williamlavant7-dev/LM2-Recomp",
+      "stars": 52,
+      "checkedAt": "2026-11-30T04:20:35.533947+00:00",
+      "evidenceUrl": "https://github.com/williamlavant7-dev/LM2-Recomp/blob/f83a6f791227a0db431603f1654d06174b518408/README.md"
+    },
     {
       "repository": "daniel-madrid-07/weeping-of-the-empire",
       "github": "https://github.com/daniel-madrid-07/weeping-of-the-empire",
@@ -316,48 +358,6 @@
       "stars": 31,
       "checkedAt": "2026-11-24T07:03:51.605662+00:00",
       "evidenceUrl": "https://github.com/Pallypots/ProjectOogie/blob/befadf893e1940c7e90091bae048a85b8754b443/README.md"
-    },
-    {
-      "repository": "skuza-oss/downhill-revived",
-      "github": "https://github.com/skuza-oss/downhill-revived",
-      "stars": 241,
-      "checkedAt": "2026-11-24T07:03:47.031564+00:00",
-      "evidenceUrl": "https://github.com/skuza-oss/downhill-revived/blob/6937e805944d6ca9d0c94f2d71ccb27638946a5e/README.md"
-    },
-    {
-      "repository": "ptfpinho23/rule-of-rose-recomp",
-      "github": "https://github.com/ptfpinho23/rule-of-rose-recomp",
-      "stars": 47,
-      "checkedAt": "2026-11-24T07:03:30.809183+00:00",
-      "evidenceUrl": "https://github.com/ptfpinho23/rule-of-rose-recomp/blob/654409cd7b35bca8f03307e353ed80c7b96b41dd/README.md"
-    },
-    {
-      "repository": "abilliontokens/bustinout-recomp",
-      "github": "https://github.com/abilliontokens/bustinout-recomp",
-      "stars": 32,
-      "checkedAt": "2026-11-23T22:45:32.712191+00:00",
-      "evidenceUrl": "https://github.com/abilliontokens/bustinout-recomp/blob/e37436806c5107ee0ed4cb4d5c7a62b4c72eb613/README.md"
-    },
-    {
-      "repository": "Augestxr/Re-Fine",
-      "github": "https://github.com/Augestxr/Re-Fine",
-      "stars": 0,
-      "checkedAt": "2026-11-23T22:45:24.913811+00:00",
-      "evidenceUrl": "https://github.com/Augestxr/Re-Fine/blob/f218f769ef18259725079fe9296f7ec1cba05ca0/README.md"
-    },
-    {
-      "repository": "TheBozos/Shinobido_WOTN_Recomp",
-      "github": "https://github.com/TheBozos/Shinobido_WOTN_Recomp",
-      "stars": 1,
-      "checkedAt": "2026-11-23T22:45:21.138374+00:00",
-      "evidenceUrl": "https://github.com/TheBozos/Shinobido_WOTN_Recomp/blob/492d8789d609a187eb8cbdb85288d4d07f6ec8ab/README.md"
-    },
-    {
-      "repository": "nacholuver1/Blitz-TheLeague-Recomp",
-      "github": "https://github.com/nacholuver1/Blitz-TheLeague-Recomp",
-      "stars": 9,
-      "checkedAt": "2026-11-23T22:45:09.159514+00:00",
-      "evidenceUrl": "https://github.com/nacholuver1/Blitz-TheLeague-Recomp/blob/ac25e62e44fbdf96853ebfd66d8c53b8b3def21f/README.md"
     }
   ]
 }
