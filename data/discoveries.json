@@ -1,14 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T04:17:57.872983+00:00",
+  "updatedAt": "2026-12-01T00:08:32.978623+00:00",
   "triage": {
     "ruleVersion": "documentary-v2",
     "reviewed": 20,
-    "added": 1,
-    "pending": 18,
+    "added": 0,
+    "pending": 19,
     "outOfScope": 0
   },
   "projects": [
+    {
+      "repository": "pedrohenrique505/relogio-esquisito",
+      "github": "https://github.com/pedrohenrique505/relogio-esquisito",
+      "stars": 1,
+      "checkedAt": "2026-12-01T00:10:53.858974+00:00",
+      "evidenceUrl": "https://github.com/pedrohenrique505/relogio-esquisito/blob/4373e6466f7afd62c8a0e93f4dd516726c3f4658/README.md"
+    },
+    {
+      "repository": "ImSoHM02/Yu-Gi-Oh---The-Falsebound-Kingdom-PC",
+      "github": "https://github.com/ImSoHM02/Yu-Gi-Oh---The-Falsebound-Kingdom-PC",
+      "stars": 2,
+      "checkedAt": "2026-12-01T00:10:45.989980+00:00",
+      "evidenceUrl": "https://github.com/ImSoHM02/Yu-Gi-Oh---The-Falsebound-Kingdom-PC/blob/9d28208dace1644b90049b311eab540d5a340311/README.md"
+    },
     {
       "repository": "Tzeentchnet/KillzoneRecomp-Extended",
       "github": "https://github.com/Tzeentchnet/KillzoneRecomp-Extended",
@@ -344,20 +358,6 @@
       "stars": 0,
       "checkedAt": "2026-11-24T21:17:11.758336+00:00",
       "evidenceUrl": "https://github.com/finalpantasy/star-road-recomp/blob/6ad1440edddadbb77720384890a2bc02e818fc08/README.md"
-    },
-    {
-      "repository": "papand7/Battlefield-1943-BC-Recompilation",
-      "github": "https://github.com/papand7/Battlefield-1943-BC-Recompilation",
-      "stars": 39,
-      "checkedAt": "2026-11-24T21:16:56.828399+00:00",
-      "evidenceUrl": "https://github.com/papand7/Battlefield-1943-BC-Recompilation/blob/d952a139a83332192c2343f2a3d89f03c9765e70/README.md"
-    },
-    {
-      "repository": "Pallypots/ProjectOogie",
-      "github": "https://github.com/Pallypots/ProjectOogie",
-      "stars": 31,
-      "checkedAt": "2026-11-24T07:03:51.605662+00:00",
-      "evidenceUrl": "https://github.com/Pallypots/ProjectOogie/blob/befadf893e1940c7e90091bae048a85b8754b443/README.md"
     }
   ]
 }

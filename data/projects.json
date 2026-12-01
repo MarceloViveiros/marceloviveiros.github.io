@@ -22,8 +22,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "dd702b0679f2240209763d00277e7343ee1424b9",
       "reviewMethod": "documentation",
-      "stars": 6186,
-      "starsCollectedAt": "2026-11-30T04:17:59.799308+00:00",
+      "stars": 6195,
+      "starsCollectedAt": "2026-12-01T00:08:34.061267+00:00",
       "content": {
         "pt": {
           "summary": "Port nativo baseado na descompilação de Ocarina of Time.",
@@ -67,7 +67,7 @@
       "approach": "source-port",
       "editionId": "ship-of-harkinian",
       "upstream": {
-        "checkedAt": "2026-11-30T04:17:59.799308+00:00",
+        "checkedAt": "2026-12-01T00:08:34.061267+00:00",
         "head": "5b388a253f3e234e380d18f5db2a2b366b63f26e",
         "pushedAt": "2026-11-29T13:38:01Z",
         "archived": false,
@@ -108,8 +108,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "b65c482ed672258eb684ab94a4e8c8aa662615ee",
       "reviewMethod": "documentation",
-      "stars": 7782,
-      "starsCollectedAt": "2026-11-30T04:18:01.495115+00:00",
+      "stars": 7785,
+      "starsCollectedAt": "2026-12-01T00:08:38.275892+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação nativa de Majora’s Mask, com melhorias visuais e mods.",
@@ -154,7 +154,7 @@
       "editionId": "zelda64-recompiled",
       "relatedProject": "https://github.com/2ship2harkinian/2ship2harkinian",
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:01.495115+00:00",
+        "checkedAt": "2026-12-01T00:08:38.275892+00:00",
         "head": "b65c482ed672258eb684ab94a4e8c8aa662615ee",
         "pushedAt": "2026-09-25T18:57:57Z",
         "archived": false,
@@ -192,8 +192,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "32c3cf73970f885c0a588623208232db72a74a58",
       "reviewMethod": "documentation",
-      "stars": 3677,
-      "starsCollectedAt": "2026-11-30T04:18:03.851165+00:00",
+      "stars": 3678,
+      "starsCollectedAt": "2026-12-01T00:08:40.125217+00:00",
       "content": {
         "pt": {
           "summary": "Port nativo de Jak 1 pelo projeto OpenGOAL.",
@@ -237,7 +237,7 @@
       "approach": "source-port",
       "editionId": "opengoal-jak1",
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:03.851165+00:00",
+        "checkedAt": "2026-12-01T00:08:40.125217+00:00",
         "head": "acf0c39262c03b9df5f4e2b7ff377c593cd2ae88",
         "pushedAt": "2026-11-28T06:50:35Z",
         "archived": false,
@@ -274,8 +274,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "cf829a9eca8fb680fba4b0409ddeb6ca92f22e3c",
       "reviewMethod": "documentation",
-      "stars": 5441,
-      "starsCollectedAt": "2026-11-30T04:18:05.735439+00:00",
+      "stars": 5442,
+      "starsCollectedAt": "2026-12-01T00:08:41.800150+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação da edição Xbox 360, com melhorias gráficas.",
@@ -319,7 +319,7 @@
       "approach": "static-recompilation",
       "editionId": "unleashed-recompiled",
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:05.735439+00:00",
+        "checkedAt": "2026-12-01T00:08:41.800150+00:00",
         "head": "4d0ca156021e67ff9412d0ec3c1beb34bcee5b8a",
         "pushedAt": "2026-11-28T12:01:17Z",
         "archived": false,
@@ -358,8 +358,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "f94e9f8647aeae07ea064dbafe407a41a922f485",
       "reviewMethod": "documentation",
-      "stars": 20544,
-      "starsCollectedAt": "2026-11-30T04:18:07.378180+00:00",
+      "stars": 20554,
+      "starsCollectedAt": "2026-12-01T00:08:42.967141+00:00",
       "content": {
         "pt": {
           "summary": "Emulador e depurador de PS3 para vários sistemas.",
@@ -403,14 +403,14 @@
       "approach": "emulation",
       "editionId": "rpcs3",
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:07.378180+00:00",
-        "head": "4421bdee3e4584e51d389183eb236b8090a1bcdf",
-        "pushedAt": "2026-11-29T20:08:31Z",
+        "checkedAt": "2026-12-01T00:08:42.967141+00:00",
+        "head": "999876cf23b3d20f0670eaf032a50b447ce6f903",
+        "pushedAt": "2026-11-30T21:59:35Z",
         "archived": false,
         "latestRelease": {
-          "tag": "v0.0.43",
-          "url": "https://github.com/RPCS3/rpcs3/releases/tag/v0.0.43",
-          "publishedAt": "2026-09-30T22:12:32Z",
+          "tag": "v0.0.44",
+          "url": "https://github.com/RPCS3/rpcs3/releases/tag/v0.0.44",
+          "publishedAt": "2026-11-30T21:59:35Z",
           "prerelease": false,
           "hasDownload": false
         },
@@ -440,8 +440,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "5aa7ffa3f4f21bba827d7865ed8f69f98f993542",
       "reviewMethod": "documentation",
-      "stars": 34420,
-      "starsCollectedAt": "2026-11-30T04:18:09.197065+00:00",
+      "stars": 34425,
+      "starsCollectedAt": "2026-12-01T00:08:44.501278+00:00",
       "content": {
         "pt": {
           "summary": "Emulador de PS4 em estágio inicial; utiliza launcher separado.",
@@ -485,7 +485,7 @@
       "approach": "emulation",
       "editionId": "shadps4",
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:09.197065+00:00",
+        "checkedAt": "2026-12-01T00:08:44.501278+00:00",
         "head": "8317cf44e0ac0a8f2bcde36f369ede568a1bc5a1",
         "pushedAt": "2026-11-30T00:41:19Z",
         "archived": false,
@@ -525,8 +525,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "7180a7bafa51afbe991523f6392f69ea1cf03e1e",
       "reviewMethod": "documentation",
-      "stars": 5080,
-      "starsCollectedAt": "2026-11-30T04:18:11.794381+00:00",
+      "stars": 5089,
+      "starsCollectedAt": "2026-12-01T00:08:46.483278+00:00",
       "fork": true,
       "parentRepository": "Supermedo/bloodborne_pc",
       "reviewedRelease": {
@@ -573,7 +573,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:11.794381+00:00",
+        "checkedAt": "2026-12-01T00:08:46.483278+00:00",
         "head": "6c97aa8bf38a049558879a6f1ca9ba4e01b9b80c",
         "pushedAt": "2026-11-24T03:24:14Z",
         "archived": false,
@@ -622,8 +622,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "d0a9b8f8969588a9ab2b1db03a35854d3af63f2e",
       "reviewMethod": "documentation",
-      "stars": 2579,
-      "starsCollectedAt": "2026-11-30T04:18:13.687953+00:00",
+      "stars": 2584,
+      "starsCollectedAt": "2026-12-01T00:08:47.605128+00:00",
       "fork": false,
       "parentRepository": null,
       "reviewedRelease": {
@@ -670,7 +670,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:13.687953+00:00",
+        "checkedAt": "2026-12-01T00:08:47.605128+00:00",
         "head": "e5908ee821cc42543741b8ab83597e3bc86a6d10",
         "pushedAt": "2026-11-25T09:52:52Z",
         "archived": false,
@@ -712,8 +712,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "6244eb9d4d3497094e21cac7dabe998ded1f2800",
       "reviewMethod": "documentation",
-      "stars": 2646,
-      "starsCollectedAt": "2026-11-30T04:18:16.193728+00:00",
+      "stars": 2653,
+      "starsCollectedAt": "2026-12-01T00:08:49.135029+00:00",
       "fork": false,
       "parentRepository": null,
       "reviewedRelease": {
@@ -760,14 +760,14 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:16.193728+00:00",
+        "checkedAt": "2026-12-01T00:08:49.135029+00:00",
         "head": "768503946a9877144ca0e3897f52945a5e68fb67",
-        "pushedAt": "2026-11-29T02:09:16Z",
+        "pushedAt": "2026-12-01T00:01:43Z",
         "archived": false,
         "latestRelease": {
-          "tag": "test-899-fg-flicker",
-          "url": "https://github.com/peiikai/LASRecomp/releases/tag/test-899-fg-flicker",
-          "publishedAt": "2026-11-28T08:05:53Z",
+          "tag": "nightly",
+          "url": "https://github.com/peiikai/LASRecomp/releases/tag/nightly",
+          "publishedAt": "2026-11-15T08:12:05Z",
           "prerelease": true,
           "hasDownload": true
         },
@@ -800,8 +800,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "70bb43859cd7ff181a6d409540b757866184d60d",
       "reviewMethod": "documentation",
-      "stars": 2114,
-      "starsCollectedAt": "2026-11-30T04:18:17.889101+00:00",
+      "stars": 2117,
+      "starsCollectedAt": "2026-12-01T00:08:50.856011+00:00",
       "fork": false,
       "parentRepository": null,
       "reviewedRelease": {
@@ -848,14 +848,14 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:17.889101+00:00",
-        "head": "c6f24fa9b4d414cd045bcf0b4b5ecaee189aa15e",
-        "pushedAt": "2026-11-26T01:54:09Z",
+        "checkedAt": "2026-12-01T00:08:50.856011+00:00",
+        "head": "b99f488b4078e7d7dff40d2666088e6a78ae383a",
+        "pushedAt": "2026-11-30T23:14:03Z",
         "archived": false,
         "latestRelease": {
-          "tag": "v0.78",
-          "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.78",
-          "publishedAt": "2026-11-26T01:54:10Z",
+          "tag": "v0.79",
+          "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.79",
+          "publishedAt": "2026-11-30T23:14:03Z",
           "prerelease": false,
           "hasDownload": true
         },
@@ -889,7 +889,7 @@
       "reviewedVersion": "3c57da4198ad62039f63f33bfd205b9916518acf",
       "reviewMethod": "documentation",
       "stars": 4240,
-      "starsCollectedAt": "2026-11-30T04:18:20.495668+00:00",
+      "starsCollectedAt": "2026-12-01T00:08:53.229020+00:00",
       "fork": false,
       "parentRepository": null,
       "reviewedRelease": {
@@ -937,7 +937,7 @@
       },
       "relatedProject": "https://github.com/Supermedo/bloodborne_pc",
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:20.495668+00:00",
+        "checkedAt": "2026-12-01T00:08:53.229020+00:00",
         "head": "0fc2921c45f8ff3900f6bfa43a299e9a4f532af4",
         "pushedAt": "2026-10-28T23:56:07Z",
         "archived": false,
@@ -977,8 +977,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "fce08780508a72f50d34a3d3a2926e746d12284c",
       "reviewMethod": "documentation",
-      "stars": 5769,
-      "starsCollectedAt": "2026-11-30T04:18:22.736658+00:00",
+      "stars": 5785,
+      "starsCollectedAt": "2026-12-01T00:08:54.722401+00:00",
       "fork": true,
       "parentRepository": "deadinside28/bloodborne_pc",
       "reviewedRelease": {
@@ -1026,7 +1026,7 @@
       },
       "relatedProject": "https://github.com/deadinside28/bloodborne_pc",
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:22.736658+00:00",
+        "checkedAt": "2026-12-01T00:08:54.722401+00:00",
         "head": "6085365d14c179612d7fffe91a989806e031aed8",
         "pushedAt": "2026-11-14T21:58:22Z",
         "archived": false,
@@ -1067,8 +1067,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "9c24de1bc3bf768968683a11095f8d916173fa7e",
       "reviewMethod": "documentation",
-      "stars": 1292,
-      "starsCollectedAt": "2026-11-30T04:18:24.546398+00:00",
+      "stars": 1298,
+      "starsCollectedAt": "2026-12-01T00:08:56.023764+00:00",
       "fork": false,
       "parentRepository": null,
       "reviewedRelease": {
@@ -1115,9 +1115,9 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:24.546398+00:00",
-        "head": "e9cd00e3412f76658bc4ab4631b9c73a1f1c18b1",
-        "pushedAt": "2026-11-27T15:06:08Z",
+        "checkedAt": "2026-12-01T00:08:56.023764+00:00",
+        "head": "fadf93461afe75931cb7418b5374303bddd292da",
+        "pushedAt": "2026-11-30T23:59:27Z",
         "archived": false,
         "latestRelease": {
           "tag": "beta-2026.11.24-161f2b9",
@@ -1156,8 +1156,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "8a0b6f7cafba22d2dc995ca1d126d74c22b65589",
       "reviewMethod": "documentation",
-      "stars": 615,
-      "starsCollectedAt": "2026-11-30T04:18:26.678583+00:00",
+      "stars": 617,
+      "starsCollectedAt": "2026-12-01T00:08:58.706943+00:00",
       "fork": false,
       "parentRepository": null,
       "reviewedRelease": {
@@ -1204,7 +1204,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:26.678583+00:00",
+        "checkedAt": "2026-12-01T00:08:58.706943+00:00",
         "head": "ee3327d7c1a1c107a16327d7c7a33c6c148b6dce",
         "pushedAt": "2026-11-14T21:30:45Z",
         "archived": false,
@@ -1308,7 +1308,7 @@
         },
         "documentationChanged": true,
         "refreshError": {
-          "checkedAt": "2026-11-30T04:17:57.872983+00:00",
+          "checkedAt": "2026-12-01T00:08:32.978623+00:00",
           "reason": "GitHub HTTP 404. Previous snapshot preserved."
         }
       },
@@ -1340,7 +1340,7 @@
       "reviewedVersion": "4099d246c927e75b4fd342ca13f4ac4395c55af5",
       "reviewMethod": "documentation",
       "stars": 1613,
-      "starsCollectedAt": "2026-11-30T04:18:29.141340+00:00",
+      "starsCollectedAt": "2026-12-01T00:09:00.699398+00:00",
       "fork": false,
       "parentRepository": null,
       "content": {
@@ -1382,7 +1382,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:29.141340+00:00",
+        "checkedAt": "2026-12-01T00:09:00.699398+00:00",
         "head": "1295ed1942f88d26329b0d4fb972318b1babb811",
         "pushedAt": "2026-11-08T19:47:02Z",
         "archived": false,
@@ -1423,7 +1423,7 @@
       "reviewedVersion": "2a4f8937f129de42d94b210090114bf798773121",
       "reviewMethod": "documentation",
       "stars": 998,
-      "starsCollectedAt": "2026-11-30T04:18:30.748619+00:00",
+      "starsCollectedAt": "2026-12-01T00:09:02.172809+00:00",
       "fork": false,
       "parentRepository": null,
       "content": {
@@ -1465,7 +1465,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:30.748619+00:00",
+        "checkedAt": "2026-12-01T00:09:02.172809+00:00",
         "head": "2a4f8937f129de42d94b210090114bf798773121",
         "pushedAt": "2024-08-21T02:53:02Z",
         "archived": false,
@@ -1507,8 +1507,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "f1dda4c28cb9ed7cc80d8c78337ee31a8d2c7d0e",
       "reviewMethod": "documentation",
-      "stars": 2537,
-      "starsCollectedAt": "2026-11-30T04:18:32.437686+00:00",
+      "stars": 2543,
+      "starsCollectedAt": "2026-12-01T00:09:03.597668+00:00",
       "fork": false,
       "parentRepository": null,
       "content": {
@@ -1551,7 +1551,7 @@
       },
       "relatedProject": "https://github.com/Zelda64Recomp/Zelda64Recomp",
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:32.437686+00:00",
+        "checkedAt": "2026-12-01T00:09:03.597668+00:00",
         "head": "7e3d051be3f344df026d44f3dee140e76cf226a8",
         "pushedAt": "2026-11-23T17:05:30Z",
         "archived": false,
@@ -1593,8 +1593,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "3322643f0bbf80d2f8f7e1c0d2c4c578515f6c90",
       "reviewMethod": "documentation",
-      "stars": 2161,
-      "starsCollectedAt": "2026-11-30T04:18:33.889981+00:00",
+      "stars": 2163,
+      "starsCollectedAt": "2026-12-01T00:09:04.823728+00:00",
       "fork": false,
       "parentRepository": null,
       "content": {
@@ -1636,7 +1636,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:33.889981+00:00",
+        "checkedAt": "2026-12-01T00:09:04.823728+00:00",
         "head": "3322643f0bbf80d2f8f7e1c0d2c4c578515f6c90",
         "pushedAt": "2026-09-15T21:17:12Z",
         "archived": false,
@@ -1679,7 +1679,7 @@
       "reviewedVersion": "32a1cb9f268dd3ac73016801025c6bbbfa20130f",
       "reviewMethod": "documentation",
       "stars": 2126,
-      "starsCollectedAt": "2026-11-30T04:18:35.697040+00:00",
+      "starsCollectedAt": "2026-12-01T00:09:06.127201+00:00",
       "fork": true,
       "parentRepository": "n64decomp/perfect_dark",
       "content": {
@@ -1721,7 +1721,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:35.697040+00:00",
+        "checkedAt": "2026-12-01T00:09:06.127201+00:00",
         "head": "a4b58e6dd14d5842d588e9841efa8bceb8b86fc3",
         "pushedAt": "2026-10-27T20:20:09Z",
         "archived": false,
@@ -1762,8 +1762,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "d8e34caf5edd2a0e2d4ec292b69145425ec6201c",
       "reviewMethod": "documentation",
-      "stars": 410,
-      "starsCollectedAt": "2026-11-30T04:18:37.277470+00:00",
+      "stars": 413,
+      "starsCollectedAt": "2026-12-01T00:09:07.333858+00:00",
       "fork": false,
       "parentRepository": null,
       "content": {
@@ -1808,7 +1808,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:37.277470+00:00",
+        "checkedAt": "2026-12-01T00:09:07.333858+00:00",
         "head": "f77825d6bc9be3f795ead9d140b410fb9c9c22c1",
         "pushedAt": "2026-10-22T08:06:07Z",
         "archived": false,
@@ -1849,8 +1849,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "535abe9559934fda7a3493c038fd238a0ef3394a",
       "reviewMethod": "documentation",
-      "stars": 338,
-      "starsCollectedAt": "2026-11-30T04:18:39.147767+00:00",
+      "stars": 339,
+      "starsCollectedAt": "2026-12-01T00:09:08.793056+00:00",
       "fork": false,
       "parentRepository": null,
       "content": {
@@ -1892,9 +1892,9 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:39.147767+00:00",
+        "checkedAt": "2026-12-01T00:09:08.793056+00:00",
         "head": "9e480017e2b223f0029977a66d3784b00442c05f",
-        "pushedAt": "2026-11-29T15:34:55Z",
+        "pushedAt": "2026-11-30T18:46:00Z",
         "archived": false,
         "latestRelease": {
           "tag": "nightly",
@@ -1933,8 +1933,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "3159679aa6ce1c56eaafb5978d838bc0422367e4",
       "reviewMethod": "documentation",
-      "stars": 197,
-      "starsCollectedAt": "2026-11-30T04:18:40.968219+00:00",
+      "stars": 199,
+      "starsCollectedAt": "2026-12-01T00:09:10.138052+00:00",
       "fork": false,
       "parentRepository": null,
       "content": {
@@ -1976,7 +1976,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:40.968219+00:00",
+        "checkedAt": "2026-12-01T00:09:10.138052+00:00",
         "head": "a2e69a1bc506865716cb4e16f2c50f047bf65e57",
         "pushedAt": "2026-10-24T03:01:09Z",
         "archived": false,
@@ -2019,7 +2019,7 @@
       "reviewedVersion": "ed1b8bb7f3f036334124ec27eb28efa64e400178",
       "reviewMethod": "documentation",
       "stars": 352,
-      "starsCollectedAt": "2026-11-30T04:18:42.689637+00:00",
+      "starsCollectedAt": "2026-12-01T00:09:11.319665+00:00",
       "fork": false,
       "parentRepository": null,
       "content": {
@@ -2061,7 +2061,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:42.689637+00:00",
+        "checkedAt": "2026-12-01T00:09:11.319665+00:00",
         "head": "d5818e0fcd23803ad0fac6a46e439c5da3255696",
         "pushedAt": "2026-11-19T02:26:14Z",
         "archived": false,
@@ -2101,8 +2101,8 @@
       "reviewedAt": "2026-10-16",
       "reviewedVersion": "09144bb092ad871584808aeead69c395edbd5200",
       "reviewMethod": "documentation",
-      "stars": 613,
-      "starsCollectedAt": "2026-11-30T04:18:44.217957+00:00",
+      "stars": 614,
+      "starsCollectedAt": "2026-12-01T00:09:12.443813+00:00",
       "fork": false,
       "parentRepository": null,
       "content": {
@@ -2144,7 +2144,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:44.217957+00:00",
+        "checkedAt": "2026-12-01T00:09:12.443813+00:00",
         "head": "09144bb092ad871584808aeead69c395edbd5200",
         "pushedAt": "2026-08-22T15:52:26Z",
         "archived": false,
@@ -2216,7 +2216,7 @@
         }
       },
       "stars": 437,
-      "starsCollectedAt": "2026-11-30T04:18:45.846794+00:00",
+      "starsCollectedAt": "2026-12-01T00:09:13.715272+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de The Darkness para PC, trazendo a campanha de tiro e os poderes sobrenaturais da versão de Xbox 360.",
@@ -2256,7 +2256,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:45.846794+00:00",
+        "checkedAt": "2026-12-01T00:09:13.715272+00:00",
         "head": "2700e7acef7e02a49173df59f990c75fd2977099",
         "pushedAt": "2026-11-18T03:05:31Z",
         "archived": false,
@@ -2322,8 +2322,8 @@
           "url": "https://github.com/TGP482/BLACK-XBERecomp/blob/39ad6973d3eed447acda81f99722ac27e6ee0b71/README.md"
         }
       },
-      "stars": 1003,
-      "starsCollectedAt": "2026-11-30T04:18:47.452346+00:00",
+      "stars": 1009,
+      "starsCollectedAt": "2026-12-01T00:09:15.078809+00:00",
       "content": {
         "pt": {
           "summary": "Adaptação de Black para Windows por recompilação da versão de Xbox, com foco no combate em primeira pessoa do jogo original.",
@@ -2363,7 +2363,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:47.452346+00:00",
+        "checkedAt": "2026-12-01T00:09:15.078809+00:00",
         "head": "10b8464fa06ebd6e54e814b250e9e3554a48ef1c",
         "pushedAt": "2026-10-29T15:04:00Z",
         "archived": false,
@@ -2430,8 +2430,8 @@
           "url": "https://github.com/Matteo842/CrashBandicoot-Launcher/blob/5c7b2ff989eb84bfa2b9143787108f5d2cea50c6/README.md"
         }
       },
-      "stars": 363,
-      "starsCollectedAt": "2026-11-30T04:18:49.623116+00:00",
+      "stars": 364,
+      "starsCollectedAt": "2026-12-01T00:09:16.572808+00:00",
       "content": {
         "pt": {
           "summary": "Projeto para jogar Crash Bandicoot no PC, levando as fases de plataforma do clássico de PlayStation a Windows e Linux.",
@@ -2471,14 +2471,14 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:49.623116+00:00",
-        "head": "eb9e2ba2dbd96b3176c65a6b0cdd12e08897574d",
-        "pushedAt": "2026-11-30T04:17:56Z",
+        "checkedAt": "2026-12-01T00:09:16.572808+00:00",
+        "head": "ea200c665089ecc7c709ce77524d9aee3be6da2f",
+        "pushedAt": "2026-12-01T00:04:34Z",
         "archived": false,
         "latestRelease": {
-          "tag": "2.8",
-          "url": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/tag/2.8",
-          "publishedAt": "2026-11-27T23:41:56Z",
+          "tag": "2.9",
+          "url": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/tag/2.9",
+          "publishedAt": "2026-11-30T23:28:52Z",
           "prerelease": false,
           "hasDownload": true
         },
@@ -2538,8 +2538,8 @@
           "url": "https://github.com/jkdansereau/goldeneye-pc-port/blob/fda76b69837e6c5aae436e0d3e798989e49b06d2/README.md"
         }
       },
-      "stars": 349,
-      "starsCollectedAt": "2026-11-30T04:18:51.302596+00:00",
+      "stars": 350,
+      "starsCollectedAt": "2026-12-01T00:09:17.745966+00:00",
       "content": {
         "pt": {
           "summary": "Adaptação de GoldenEye 007 para Windows e Linux, baseada no jogo de espionagem e tiro em primeira pessoa do Nintendo 64.",
@@ -2579,7 +2579,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:51.302596+00:00",
+        "checkedAt": "2026-12-01T00:09:17.745966+00:00",
         "head": "10862b42d8f778d558e551a10069202970d09d2e",
         "pushedAt": "2026-11-28T22:25:37Z",
         "archived": false,
@@ -2647,8 +2647,8 @@
           "url": "https://github.com/SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port/blob/7496d7da1562d9d2a82d19c9eacf6f4ea2ebc366/README.md"
         }
       },
-      "stars": 336,
-      "starsCollectedAt": "2026-11-30T04:18:53.561624+00:00",
+      "stars": 334,
+      "starsCollectedAt": "2026-12-01T00:09:19.145642+00:00",
       "content": {
         "pt": {
           "summary": "Open Nectar leva Pikmin do GameCube ao PC: exploração e estratégia com pequenas criaturas para superar obstáculos e recolher recursos.",
@@ -2688,14 +2688,14 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:53.561624+00:00",
-        "head": "af67c0d8d3de8dcc676b01e2051e74e01ff2a8e9",
-        "pushedAt": "2026-11-26T09:37:09Z",
+        "checkedAt": "2026-12-01T00:09:19.145642+00:00",
+        "head": "229f6fac23fe2142fb127298008892f28f41b1e3",
+        "pushedAt": "2026-11-30T09:35:23Z",
         "archived": false,
         "latestRelease": {
-          "tag": "1.3",
-          "url": "https://github.com/SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port/releases/tag/1.3",
-          "publishedAt": "2026-11-11T22:15:57Z",
+          "tag": "1.4",
+          "url": "https://github.com/SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port/releases/tag/1.4",
+          "publishedAt": "2026-11-30T10:42:18Z",
           "prerelease": false,
           "hasDownload": true
         },
@@ -2754,8 +2754,8 @@
           "url": "https://github.com/TGP482/SCDA-XBERecomp/blob/e8f8b443e97cc89c8b1f009df5b6b66e50a771ee/README.md"
         }
       },
-      "stars": 517,
-      "starsCollectedAt": "2026-11-30T04:18:55.039466+00:00",
+      "stars": 520,
+      "starsCollectedAt": "2026-12-01T00:09:20.488071+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação da versão de Xbox de Splinter Cell: Double Agent para Windows, centrada nas missões de infiltração de Sam Fisher.",
@@ -2795,14 +2795,14 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:55.039466+00:00",
-        "head": "d2d39141c030d0c699977bdfc9b802f3687978aa",
-        "pushedAt": "2026-11-29T14:36:27Z",
+        "checkedAt": "2026-12-01T00:09:20.488071+00:00",
+        "head": "b41c201be3869c5fb783df275580568ccc70065b",
+        "pushedAt": "2026-11-30T17:26:21Z",
         "archived": false,
         "latestRelease": {
-          "tag": "V3",
-          "url": "https://github.com/TGP482/SCDA-XBERecomp/releases/tag/V3",
-          "publishedAt": "2026-10-29T14:40:46Z",
+          "tag": "V4",
+          "url": "https://github.com/TGP482/SCDA-XBERecomp/releases/tag/V4",
+          "publishedAt": "2026-11-30T17:26:21Z",
           "prerelease": false,
           "hasDownload": true
         },
@@ -2862,8 +2862,8 @@
           "url": "https://github.com/Dyotson/ForzaHorizon1-ReImagined/blob/af8dd5b7a9d918215e147daa1520420faa20e5d6/README.md"
         }
       },
-      "stars": 516,
-      "starsCollectedAt": "2026-11-30T04:18:57.592855+00:00",
+      "stars": 518,
+      "starsCollectedAt": "2026-12-01T00:09:22.170254+00:00",
       "content": {
         "pt": {
           "summary": "ReImagined adapta o primeiro Forza Horizon de Xbox 360 para PC, com a proposta de corrida em mundo aberto do festival Horizon.",
@@ -2903,9 +2903,9 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:57.592855+00:00",
-        "head": "2fd584478c86a2cda6569c22d53df9bd38dbed63",
-        "pushedAt": "2026-11-30T04:02:04Z",
+        "checkedAt": "2026-12-01T00:09:22.170254+00:00",
+        "head": "2956c5fd0353c444337315f3e4649d3d656b5852",
+        "pushedAt": "2026-12-01T00:01:26Z",
         "archived": false,
         "latestRelease": {
           "tag": "v0.4.3",
@@ -2969,8 +2969,8 @@
           "url": "https://github.com/TekRantGaming/king-kong-recompiled/blob/c852d9f467201e9a02c1aaf099b65522535b3473/README.md"
         }
       },
-      "stars": 303,
-      "starsCollectedAt": "2026-11-30T04:18:59.399299+00:00",
+      "stars": 304,
+      "starsCollectedAt": "2026-12-01T00:09:23.284095+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Peter Jackson’s King Kong para Windows, baseada na versão de Xbox 360 da aventura de ação ambientada na Ilha da Caveira.",
@@ -3010,7 +3010,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:18:59.399299+00:00",
+        "checkedAt": "2026-12-01T00:09:23.284095+00:00",
         "head": "e3e5d3f488cbdcd35afd0a1f08b958b0b50f03c3",
         "pushedAt": "2026-11-09T04:47:28Z",
         "archived": false,
@@ -3078,8 +3078,8 @@
           "url": "https://github.com/NoRain211/doaxvb-re/blob/e282a3fc15c793e621098fc0a5d9e70aa6a6e9c2/README.md"
         }
       },
-      "stars": 281,
-      "starsCollectedAt": "2026-11-30T04:19:01.559788+00:00",
+      "stars": 280,
+      "starsCollectedAt": "2026-12-01T00:09:24.700648+00:00",
       "content": {
         "pt": {
           "summary": "Port de Dead or Alive Xtreme Beach Volleyball do Xbox para PC, com partidas de vôlei e atividades de férias na ilha de Zack.",
@@ -3119,7 +3119,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:01.559788+00:00",
+        "checkedAt": "2026-12-01T00:09:24.700648+00:00",
         "head": "cccfd8d9114d779a2850afc66fb55205230c96b0",
         "pushedAt": "2026-11-28T07:53:46Z",
         "archived": false,
@@ -3186,8 +3186,8 @@
           "url": "https://github.com/jackpoison-prog/RingOut/blob/6aa0179f8efbb8e0040e6383b3a486e94fbbb58c/README.md"
         }
       },
-      "stars": 201,
-      "starsCollectedAt": "2026-11-30T04:19:03.397309+00:00",
+      "stars": 202,
+      "starsCollectedAt": "2026-12-01T00:09:25.911780+00:00",
       "content": {
         "pt": {
           "summary": "Soulcalibur II recompila a edição GameCube de Soulcalibur II para PC, levando os duelos com armas do jogo a um runtime derivado do Dolphin.",
@@ -3227,7 +3227,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:03.397309+00:00",
+        "checkedAt": "2026-12-01T00:09:25.911780+00:00",
         "head": "3ed13df7f13674a02be275cffc27eae91b723aa8",
         "pushedAt": "2026-11-25T12:21:05Z",
         "archived": false,
@@ -3294,8 +3294,8 @@
           "url": "https://github.com/DahSidiAbdallah/ConkerBFDReloaded/blob/b5b2d6d697766dfecc13f4169e3a1141af58ef7e/README.md"
         }
       },
-      "stars": 202,
-      "starsCollectedAt": "2026-11-30T04:19:05.064820+00:00",
+      "stars": 205,
+      "starsCollectedAt": "2026-12-01T00:09:27.119821+00:00",
       "content": {
         "pt": {
           "summary": "Conker do Nintendo 64 no PC, com modo Classic fiel ao original e modo Modern com tela ampla, câmera livre e outras melhorias.",
@@ -3335,7 +3335,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:05.064820+00:00",
+        "checkedAt": "2026-12-01T00:09:27.119821+00:00",
         "head": "1c865a0db019c12e08fcac8a0db01e3db493628d",
         "pushedAt": "2026-11-16T13:01:27Z",
         "archived": false,
@@ -3403,7 +3403,7 @@
         }
       },
       "stars": 129,
-      "starsCollectedAt": "2026-11-30T04:19:06.695028+00:00",
+      "starsCollectedAt": "2026-12-01T00:09:28.380607+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Earthworm Jim HD para Windows / Linux, baseada na versão de Xbox.",
@@ -3443,7 +3443,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:06.695028+00:00",
+        "checkedAt": "2026-12-01T00:09:28.380607+00:00",
         "head": "a0203ce6287e305cf0eef4e97f3c598cc6d953ab",
         "pushedAt": "2026-10-18T00:30:53Z",
         "archived": false,
@@ -3509,8 +3509,8 @@
           "url": "https://github.com/raulzrrs/letsgo-recomp/blob/884f6d78035e537653c36579178cb0bb0c0b4f1d/README.md"
         }
       },
-      "stars": 332,
-      "starsCollectedAt": "2026-11-30T04:19:08.257505+00:00",
+      "stars": 334,
+      "starsCollectedAt": "2026-12-01T00:09:29.461078+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Pokémon: Let's Go, Pikachu! / Let's Go, Eevee! para Windows, baseada na versão de Switch.",
@@ -3550,7 +3550,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:08.257505+00:00",
+        "checkedAt": "2026-12-01T00:09:29.461078+00:00",
         "head": "47e300016768d945f0f8f130fa1250f826e1b24c",
         "pushedAt": "2026-11-21T21:02:31Z",
         "archived": false,
@@ -3619,7 +3619,7 @@
         }
       },
       "stars": 117,
-      "starsCollectedAt": "2026-11-30T04:19:10.701663+00:00",
+      "starsCollectedAt": "2026-12-01T00:09:31.398653+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de The Lord of the Rings: The Two Towers para Windows / Linux / macOS, baseada na versão de Xbox.",
@@ -3659,7 +3659,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:10.701663+00:00",
+        "checkedAt": "2026-12-01T00:09:31.398653+00:00",
         "head": "96c1623432cd550568efd405d33b413fd0dc2493",
         "pushedAt": "2026-11-19T00:04:54Z",
         "archived": false,
@@ -3694,8 +3694,8 @@
       "reviewedAt": "2026-10-21",
       "reviewedVersion": "fc960278d21418c6262dc802e215f1d1c54a3965",
       "reviewMethod": "documentation",
-      "stars": 294,
-      "starsCollectedAt": "2026-11-30T04:19:13.542166+00:00",
+      "stars": 293,
+      "starsCollectedAt": "2026-12-01T00:09:32.975874+00:00",
       "content": {
         "pt": {
           "summary": "Lutas de rua no universo do hip-hop: Def Jam: Fight for NY chega ao PC por recompilação da versão de Xbox, com resolução ajustável, controles modernos e partidas locais para até quatro jogadores.",
@@ -3761,15 +3761,15 @@
         "videoId": "KrUxit6Ezgc"
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:13.542166+00:00",
-        "head": "c4e88fc9ce45c9ad32a36e5a498fa7aed79863db",
-        "pushedAt": "2026-11-30T03:12:46Z",
+        "checkedAt": "2026-12-01T00:09:32.975874+00:00",
+        "head": "a7ef897bfc991f72f2821adbfd8eaf8a599166f2",
+        "pushedAt": "2026-11-30T19:31:32Z",
         "archived": false,
         "latestRelease": {
-          "tag": "v1.3.0-rc.1-issue330",
-          "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/tag/v1.3.0-rc.1-issue330",
-          "publishedAt": "2026-11-30T00:27:30Z",
-          "prerelease": true,
+          "tag": "v1.3.0",
+          "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/tag/v1.3.0",
+          "publishedAt": "2026-11-30T18:53:55Z",
+          "prerelease": false,
           "hasDownload": true
         },
         "documentationChanged": true
@@ -3829,8 +3829,8 @@
           "url": "https://github.com/nikolaygorb/PerfectDarkZeroRecomp/blob/4fa51e894c709dcff0d23d4732bfa760da3609b4/README.md"
         }
       },
-      "stars": 100,
-      "starsCollectedAt": "2026-11-30T04:19:15.219401+00:00",
+      "stars": 102,
+      "starsCollectedAt": "2026-12-01T00:09:34.122015+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Perfect Dark Zero para Windows / Linux / macOS, baseada na versão de Xbox 360.",
@@ -3870,7 +3870,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:15.219401+00:00",
+        "checkedAt": "2026-12-01T00:09:34.122015+00:00",
         "head": "b1982fb8821139f266c1cdf56016d7850b294336",
         "pushedAt": "2026-11-27T16:18:09Z",
         "archived": false,
@@ -3937,8 +3937,8 @@
           "url": "https://github.com/jessetbh/WCWvsNWOWorldTourRecomp/blob/89739f7a49c154f8e3bcec297063bb017300c075/README.md"
         }
       },
-      "stars": 49,
-      "starsCollectedAt": "2026-11-30T04:19:17.188194+00:00",
+      "stars": 50,
+      "starsCollectedAt": "2026-12-01T00:09:35.589942+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de WCW vs. nWo: World Tour para Windows / Linux, baseada na versão de Nintendo 64.",
@@ -3978,7 +3978,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:17.188194+00:00",
+        "checkedAt": "2026-12-01T00:09:35.589942+00:00",
         "head": "16672eb6339ebdf6f03b3184070022120d2cb635",
         "pushedAt": "2026-11-24T22:19:00Z",
         "archived": false,
@@ -4045,8 +4045,8 @@
           "url": "https://github.com/saulob/crackdown-xbox360-recompiled/blob/34f46c68af2e8d134235cdb86b530424ed885c1b/README.md"
         }
       },
-      "stars": 148,
-      "starsCollectedAt": "2026-11-30T04:19:18.828194+00:00",
+      "stars": 149,
+      "starsCollectedAt": "2026-12-01T00:09:36.833440+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Crackdown para Windows / Linux, baseada na versão de Xbox 360.",
@@ -4086,7 +4086,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:18.828194+00:00",
+        "checkedAt": "2026-12-01T00:09:36.833440+00:00",
         "head": "33ab1b632e38cb5c1c39a3d56c479537b9e0d185",
         "pushedAt": "2026-11-27T19:43:38Z",
         "archived": false,
@@ -4153,7 +4153,7 @@
         }
       },
       "stars": 88,
-      "starsCollectedAt": "2026-11-30T04:19:20.552113+00:00",
+      "starsCollectedAt": "2026-12-01T00:09:38.252553+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Forza Motorsport 2 para Windows, baseada na versão de Xbox 360.",
@@ -4193,14 +4193,14 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:20.552113+00:00",
-        "head": "2965cf8f6f1d3b4b2c11cda9b12fdd0c5ce2d2bf",
-        "pushedAt": "2026-11-29T17:42:20Z",
+        "checkedAt": "2026-12-01T00:09:38.252553+00:00",
+        "head": "2ac2759cdccf8422013ac0d54f777007c7a67987",
+        "pushedAt": "2026-11-30T11:55:31Z",
         "archived": false,
         "latestRelease": {
-          "tag": "v0.14.1",
-          "url": "https://github.com/zer0ducksgiven/Forza-Motorsport-2-ReGPU/releases/tag/v0.14.1",
-          "publishedAt": "2026-11-22T18:42:49Z",
+          "tag": "v0.14.3",
+          "url": "https://github.com/zer0ducksgiven/Forza-Motorsport-2-ReGPU/releases/tag/v0.14.3",
+          "publishedAt": "2026-11-30T11:55:31Z",
           "prerelease": false,
           "hasDownload": true
         },
@@ -4260,8 +4260,8 @@
           "url": "https://github.com/Maxilure/MindOver-Recomp/blob/2639aca06395a67ee8749364d1b6467c878aa50c/README.md"
         }
       },
-      "stars": 51,
-      "starsCollectedAt": "2026-11-30T04:19:22.356563+00:00",
+      "stars": 52,
+      "starsCollectedAt": "2026-12-01T00:09:39.546600+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Crash: Mind over Mutant para Windows / Linux, baseada na versão de Xbox 360.",
@@ -4301,7 +4301,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:22.356563+00:00",
+        "checkedAt": "2026-12-01T00:09:39.546600+00:00",
         "head": "e2b1b222f04f140685298dfbca0a0051d375822c",
         "pushedAt": "2026-11-29T04:56:18Z",
         "archived": false,
@@ -4368,7 +4368,7 @@
         }
       },
       "stars": 117,
-      "starsCollectedAt": "2026-11-30T04:19:24.229528+00:00",
+      "starsCollectedAt": "2026-12-01T00:09:40.926719+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Midtown Madness 3 para Windows, baseada na versão de Xbox.",
@@ -4408,7 +4408,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:24.229528+00:00",
+        "checkedAt": "2026-12-01T00:09:40.926719+00:00",
         "head": "6f6fb1faa7ffb087444b5a03f9e4c83ba507a997",
         "pushedAt": "2026-11-25T16:25:31Z",
         "archived": false,
@@ -4474,8 +4474,8 @@
           "url": "https://github.com/TGP482/007FRWL-XBERecomp/blob/4f32161741ecde02c338c858e764dad7aac3380e/README.md"
         }
       },
-      "stars": 195,
-      "starsCollectedAt": "2026-11-30T04:19:25.759522+00:00",
+      "stars": 196,
+      "starsCollectedAt": "2026-12-01T00:09:42.038575+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de 007: From Russia with Love para Windows, baseada na versão de Xbox.",
@@ -4515,7 +4515,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:25.759522+00:00",
+        "checkedAt": "2026-12-01T00:09:42.038575+00:00",
         "head": "1ff350a4902caa2cc733277087a788ed731cb9fb",
         "pushedAt": "2026-10-29T15:39:54Z",
         "archived": false,
@@ -4582,8 +4582,8 @@
           "url": "https://github.com/morerokk/MHGURecomp/blob/21e5941c00d3d5644470ea0ad7f00ef21b29c341/README.md"
         }
       },
-      "stars": 802,
-      "starsCollectedAt": "2026-11-30T04:19:27.495074+00:00",
+      "stars": 809,
+      "starsCollectedAt": "2026-12-01T00:09:43.145699+00:00",
       "content": {
         "pt": {
           "summary": "Adaptação de Monster Hunter Generations Ultimate para Windows / Linux, baseada na versão de Switch.",
@@ -4623,15 +4623,15 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:27.495074+00:00",
-        "head": "bdf0231916334b90d7799aa3b8757793ed4a7d5e",
-        "pushedAt": "2026-11-29T23:20:20Z",
+        "checkedAt": "2026-12-01T00:09:43.145699+00:00",
+        "head": "931a691af89dafefd6a744a3117a12ef722fc456",
+        "pushedAt": "2026-11-30T21:22:47Z",
         "archived": false,
         "latestRelease": {
-          "tag": "0.20.9",
-          "url": "https://github.com/morerokk/MHGURecomp/releases/tag/0.20.9",
-          "publishedAt": "2026-11-29T20:27:57Z",
-          "prerelease": true,
+          "tag": "0.21.0",
+          "url": "https://github.com/morerokk/MHGURecomp/releases/tag/0.21.0",
+          "publishedAt": "2026-11-30T21:22:48Z",
+          "prerelease": false,
           "hasDownload": true
         },
         "documentationChanged": true
@@ -4692,7 +4692,7 @@
         }
       },
       "stars": 68,
-      "starsCollectedAt": "2026-11-30T04:19:29.658800+00:00",
+      "starsCollectedAt": "2026-12-01T00:09:44.456108+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Dead or Alive 3 para Windows / Linux / macOS, baseada na versão de Xbox.",
@@ -4732,7 +4732,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:29.658800+00:00",
+        "checkedAt": "2026-12-01T00:09:44.456108+00:00",
         "head": "5a8bbd93bf1ccbfc9096aa0c9323e00199c66e8f",
         "pushedAt": "2026-11-29T22:22:39Z",
         "archived": false,
@@ -4800,7 +4800,7 @@
         }
       },
       "stars": 21,
-      "starsCollectedAt": "2026-11-30T04:19:31.168132+00:00",
+      "starsCollectedAt": "2026-12-01T00:09:45.668723+00:00",
       "content": {
         "pt": {
           "summary": "Adaptação de BattleTanx: Global Assault para Windows / Linux, baseada na versão de Nintendo 64.",
@@ -4840,7 +4840,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:31.168132+00:00",
+        "checkedAt": "2026-12-01T00:09:45.668723+00:00",
         "head": "3c074c3bd9e20e81c32a37b588a70ecd2073e128",
         "pushedAt": "2026-10-15T18:53:20Z",
         "archived": false,
@@ -4907,7 +4907,7 @@
         }
       },
       "stars": 21,
-      "starsCollectedAt": "2026-11-30T04:19:32.772044+00:00",
+      "starsCollectedAt": "2026-12-01T00:09:46.885135+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Namco's Point Blank para Windows, baseada na versão de PlayStation.",
@@ -4947,7 +4947,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:32.772044+00:00",
+        "checkedAt": "2026-12-01T00:09:46.885135+00:00",
         "head": "15c48788c5d02b0075343f007e282193426cd27b",
         "pushedAt": "2026-10-13T22:17:54Z",
         "archived": false,
@@ -5014,8 +5014,8 @@
           "url": "https://github.com/Shagg88/COGBox/blob/5c8b55a163f985e9d3e7c61266b11ee958f61d47/README.md"
         }
       },
-      "stars": 630,
-      "starsCollectedAt": "2026-11-30T04:19:34.300527+00:00",
+      "stars": 636,
+      "starsCollectedAt": "2026-12-01T00:09:48.206504+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Gears of War 2 / Gears of War 3 / Gears of War: Judgment para Windows / Linux, baseada na versão de Xbox 360.",
@@ -5055,14 +5055,14 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:34.300527+00:00",
-        "head": "43b3a4bb5fca92f0d7dae67d42a06bf5f821e12c",
-        "pushedAt": "2026-11-29T09:24:14Z",
+        "checkedAt": "2026-12-01T00:09:48.206504+00:00",
+        "head": "b7ea37a122277ed57b863242ac42bc3bd65b5a99",
+        "pushedAt": "2026-11-30T20:55:29Z",
         "archived": false,
         "latestRelease": {
-          "tag": "0.6.9",
-          "url": "https://github.com/Shagg88/COGBox/releases/tag/0.6.9",
-          "publishedAt": "2026-11-25T03:26:48Z",
+          "tag": "0.7.1",
+          "url": "https://github.com/Shagg88/COGBox/releases/tag/0.7.1",
+          "publishedAt": "2026-11-30T20:55:39Z",
           "prerelease": false,
           "hasDownload": true
         },
@@ -5122,7 +5122,7 @@
         }
       },
       "stars": 14,
-      "starsCollectedAt": "2026-11-30T04:19:36.014390+00:00",
+      "starsCollectedAt": "2026-12-01T00:09:49.413371+00:00",
       "content": {
         "pt": {
           "summary": "Adaptação de Digimon World 2003 para Windows, baseada na versão de PS1.",
@@ -5162,14 +5162,14 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:36.014390+00:00",
-        "head": "8e7807d3026bd95b86f2e888fb2fa76a20ef4931",
-        "pushedAt": "2026-11-26T00:28:21Z",
+        "checkedAt": "2026-12-01T00:09:49.413371+00:00",
+        "head": "e5a325b6033ff074bf9b091a545624f6db3a2857",
+        "pushedAt": "2026-11-30T12:54:50Z",
         "archived": false,
         "latestRelease": {
-          "tag": "v0.21.1",
-          "url": "https://github.com/Feerdus95/dw3-native-port/releases/tag/v0.21.1",
-          "publishedAt": "2026-11-26T00:37:22Z",
+          "tag": "v0.21.2",
+          "url": "https://github.com/Feerdus95/dw3-native-port/releases/tag/v0.21.2",
+          "publishedAt": "2026-11-30T12:56:14Z",
           "prerelease": true,
           "hasDownload": true
         },
@@ -5228,8 +5228,8 @@
           "url": "https://github.com/TGP482/007Nightfire-XBERecomp/blob/b1822872cacf8514db209fa1ee03f3d3ee622b01/README.md"
         }
       },
-      "stars": 176,
-      "starsCollectedAt": "2026-11-30T04:19:37.515528+00:00",
+      "stars": 177,
+      "starsCollectedAt": "2026-12-01T00:09:50.547665+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de 007: Nightfire para Windows, baseada na versão de Xbox.",
@@ -5269,14 +5269,14 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:37.515528+00:00",
-        "head": "62f6f87384ac44ae2720292d1f6f1edda0848220",
-        "pushedAt": "2026-11-29T18:34:36Z",
+        "checkedAt": "2026-12-01T00:09:50.547665+00:00",
+        "head": "0ef855cf5eff7f0ea5a11a8b21c9c29be7b95980",
+        "pushedAt": "2026-11-30T17:13:30Z",
         "archived": false,
         "latestRelease": {
-          "tag": "V2",
-          "url": "https://github.com/TGP482/007Nightfire-XBERecomp/releases/tag/V2",
-          "publishedAt": "2026-11-05T20:18:02Z",
+          "tag": "V3",
+          "url": "https://github.com/TGP482/007Nightfire-XBERecomp/releases/tag/V3",
+          "publishedAt": "2026-11-30T17:13:30Z",
           "prerelease": false,
           "hasDownload": true
         },
@@ -5335,8 +5335,8 @@
           "url": "https://github.com/TekRantGaming/cartoon-network-racing-recompiled/blob/96e178373469bfb4f5ffac51f762910546972825/README.md"
         }
       },
-      "stars": 23,
-      "starsCollectedAt": "2026-11-30T04:19:39.217041+00:00",
+      "stars": 24,
+      "starsCollectedAt": "2026-12-01T00:09:51.745005+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Cartoon Network Racing para Windows, baseada na versão de PS2.",
@@ -5376,7 +5376,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:39.217041+00:00",
+        "checkedAt": "2026-12-01T00:09:51.745005+00:00",
         "head": "96e178373469bfb4f5ffac51f762910546972825",
         "pushedAt": "2026-10-30T17:40:59Z",
         "archived": false,
@@ -5443,8 +5443,8 @@
           "url": "https://github.com/TheBozos/TMB_Recomp/blob/a7869c0af8e9e0f65e45c617b1ce0972f2259e5b/README.md"
         }
       },
-      "stars": 52,
-      "starsCollectedAt": "2026-11-30T04:19:41.024046+00:00",
+      "stars": 53,
+      "starsCollectedAt": "2026-12-01T00:09:52.887808+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Twisted Metal: Black para Windows / Linux, baseada na versão de PS2.",
@@ -5484,14 +5484,14 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:41.024046+00:00",
-        "head": "09e8c8b45fb772604af76986bd1f798f409a3b9e",
-        "pushedAt": "2026-11-27T09:47:12Z",
+        "checkedAt": "2026-12-01T00:09:52.887808+00:00",
+        "head": "6db6a16b0d4d796cbbb8e04d95b5430f6d9a530b",
+        "pushedAt": "2026-11-30T21:37:20Z",
         "archived": false,
         "latestRelease": {
-          "tag": "v0.7.0",
-          "url": "https://github.com/TheBozos/TMB_Recomp/releases/tag/v0.7.0",
-          "publishedAt": "2026-11-27T09:46:00Z",
+          "tag": "v0.7.2",
+          "url": "https://github.com/TheBozos/TMB_Recomp/releases/tag/v0.7.2",
+          "publishedAt": "2026-11-30T21:35:53Z",
           "prerelease": false,
           "hasDownload": true
         },
@@ -5551,7 +5551,7 @@
         }
       },
       "stars": 65,
-      "starsCollectedAt": "2026-11-30T04:19:42.683998+00:00",
+      "starsCollectedAt": "2026-12-01T00:09:54.537484+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Red Dead Revolver para Windows, baseada na versão de Xbox.",
@@ -5591,7 +5591,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:42.683998+00:00",
+        "checkedAt": "2026-12-01T00:09:54.537484+00:00",
         "head": "d7a94caf6f193ad18ad891bb3ef3aa503dda2210",
         "pushedAt": "2026-11-08T08:30:15Z",
         "archived": false,
@@ -5657,8 +5657,8 @@
           "url": "https://github.com/AmarilloNL/ssx-recomp/blob/04f0f32efb8c78132fc4bc2a4074e8a7cf86b081/README.md"
         }
       },
-      "stars": 43,
-      "starsCollectedAt": "2026-11-30T04:19:44.306808+00:00",
+      "stars": 44,
+      "starsCollectedAt": "2026-12-01T00:09:55.811850+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de SSX (2012) para Windows, baseada na versão de Xbox 360.",
@@ -5698,7 +5698,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:44.306808+00:00",
+        "checkedAt": "2026-12-01T00:09:55.811850+00:00",
         "head": "81bcd60aa16ffa65867ff87103b7eaaba04595ea",
         "pushedAt": "2026-11-29T17:28:03Z",
         "archived": false,
@@ -5766,7 +5766,7 @@
         }
       },
       "stars": 28,
-      "starsCollectedAt": "2026-11-30T04:19:45.823522+00:00",
+      "starsCollectedAt": "2026-12-01T00:09:56.989132+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Tony Hawk's Proving Ground para Windows / Linux, baseada na versão de Xbox 360.",
@@ -5806,7 +5806,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:45.823522+00:00",
+        "checkedAt": "2026-12-01T00:09:56.989132+00:00",
         "head": "44c593a6197c025c04a526e65a00502ca3b77955",
         "pushedAt": "2026-11-12T01:16:43Z",
         "archived": false,
@@ -5874,7 +5874,7 @@
         }
       },
       "stars": 0,
-      "starsCollectedAt": "2026-11-30T04:19:47.994971+00:00",
+      "starsCollectedAt": "2026-12-01T00:09:58.495662+00:00",
       "content": {
         "pt": {
           "summary": "Adaptação de GoldenEye 007 para Windows / Linux, baseada na versão de PS4.",
@@ -5914,7 +5914,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:47.994971+00:00",
+        "checkedAt": "2026-12-01T00:09:58.495662+00:00",
         "head": "1555db9f45087f7fab594bb0bf0751caef2c8442",
         "pushedAt": "2026-10-28T21:45:35Z",
         "archived": false,
@@ -5981,7 +5981,7 @@
         }
       },
       "stars": 0,
-      "starsCollectedAt": "2026-11-30T04:19:50.609667+00:00",
+      "starsCollectedAt": "2026-12-01T00:10:00.346511+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Rogue Galaxy HD para Windows, baseada na versão de PS2.",
@@ -6021,7 +6021,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:50.609667+00:00",
+        "checkedAt": "2026-12-01T00:10:00.346511+00:00",
         "head": "af7dcade335ebdf7e346fb3174897a9da87f7251",
         "pushedAt": "2026-11-06T01:24:43Z",
         "archived": false,
@@ -6087,8 +6087,8 @@
           "url": "https://github.com/TGP482/RDR-XBERecomp/blob/25ab10240928b5b3674b119427922e4a9566b495/README.md"
         }
       },
-      "stars": 189,
-      "starsCollectedAt": "2026-11-30T04:19:52.078586+00:00",
+      "stars": 192,
+      "starsCollectedAt": "2026-12-01T00:10:01.764042+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Red Dead Revolver para Windows, baseada na versão de Xbox.",
@@ -6128,7 +6128,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:52.078586+00:00",
+        "checkedAt": "2026-12-01T00:10:01.764042+00:00",
         "head": "b04a483ba3c436ccdeb7c57a268b8d99ad589119",
         "pushedAt": "2026-11-11T16:15:08Z",
         "archived": false,
@@ -6195,8 +6195,8 @@
           "url": "https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/55722bd4e41937a6dac8c81dcd2fea821412caee/README.md"
         }
       },
-      "stars": 99,
-      "starsCollectedAt": "2026-11-30T04:19:54.315446+00:00",
+      "stars": 100,
+      "starsCollectedAt": "2026-12-01T00:10:03.466152+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de TimeSplitters 2 para Windows / Linux, baseada na versão de PS2.",
@@ -6236,14 +6236,14 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:54.315446+00:00",
-        "head": "dcfbf84eac6b0ba5e83a0f932cd4586048b0dfd2",
-        "pushedAt": "2026-11-28T17:48:57Z",
+        "checkedAt": "2026-12-01T00:10:03.466152+00:00",
+        "head": "445c1963fc46e55bc523d3d11212bd02b55619bd",
+        "pushedAt": "2026-11-30T22:45:02Z",
         "archived": false,
         "latestRelease": {
-          "tag": "v1.3.3",
-          "url": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/releases/tag/v1.3.3",
-          "publishedAt": "2026-11-27T11:46:49Z",
+          "tag": "v1.4.5.1",
+          "url": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/releases/tag/v1.4.5.1",
+          "publishedAt": "2026-11-30T22:45:02Z",
           "prerelease": false,
           "hasDownload": true
         },
@@ -6303,8 +6303,8 @@
           "url": "https://github.com/TheBozos/DC_Recomp/blob/a96c67d850c5498fb2f71d8f0d83c2f63bed8845/README.md"
         }
       },
-      "stars": 15,
-      "starsCollectedAt": "2026-11-30T04:19:56.093290+00:00",
+      "stars": 17,
+      "starsCollectedAt": "2026-12-01T00:10:04.635488+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Dark Cloud para Windows / Linux, baseada na versão de PS2.",
@@ -6344,14 +6344,14 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:56.093290+00:00",
-        "head": "97b15a717e0106035e6751904af89a516be2ce05",
-        "pushedAt": "2026-11-30T00:26:10Z",
+        "checkedAt": "2026-12-01T00:10:04.635488+00:00",
+        "head": "e61fb960e3c4b57e91cce5643d92a4654adc3138",
+        "pushedAt": "2026-11-30T23:40:20Z",
         "archived": false,
         "latestRelease": {
-          "tag": "v0.5.0",
-          "url": "https://github.com/TheBozos/DC_Recomp/releases/tag/v0.5.0",
-          "publishedAt": "2026-11-28T20:02:14Z",
+          "tag": "v0.6.0",
+          "url": "https://github.com/TheBozos/DC_Recomp/releases/tag/v0.6.0",
+          "publishedAt": "2026-12-01T00:04:19Z",
           "prerelease": false,
           "hasDownload": true
         },
@@ -6411,7 +6411,7 @@
         }
       },
       "stars": 25,
-      "starsCollectedAt": "2026-11-30T04:19:57.573239+00:00",
+      "starsCollectedAt": "2026-12-01T00:10:05.791592+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Batman Begins para Windows, baseada na versão de Xbox.",
@@ -6451,7 +6451,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:57.573239+00:00",
+        "checkedAt": "2026-12-01T00:10:05.791592+00:00",
         "head": "af948d979f6638f3b82be3e3def6e91ec4821b5b",
         "pushedAt": "2026-11-25T21:50:23Z",
         "archived": false,
@@ -6519,8 +6519,8 @@
           "url": "https://github.com/SlickAmogus/silent-hill-decomp/blob/1cc65c095787cea90391905fd202f93915a9e7d2/README.md"
         }
       },
-      "stars": 928,
-      "starsCollectedAt": "2026-11-30T04:19:59.639236+00:00",
+      "stars": 933,
+      "starsCollectedAt": "2026-12-01T00:10:07.201812+00:00",
       "content": {
         "pt": {
           "summary": "Adaptação de Silent Hill para Windows / Linux / macOS, baseada na versão de PS1.",
@@ -6560,9 +6560,9 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:19:59.639236+00:00",
-        "head": "4e1df28b98601edda38f48fc0a297cc5f7e396d6",
-        "pushedAt": "2026-11-27T19:19:52Z",
+        "checkedAt": "2026-12-01T00:10:07.201812+00:00",
+        "head": "1d6cb874a50c0a1b381d19863cd329ca168744bb",
+        "pushedAt": "2026-11-30T22:56:10Z",
         "archived": false,
         "latestRelease": {
           "tag": "uwp-alpha-2",
@@ -6627,7 +6627,7 @@
         }
       },
       "stars": 8,
-      "starsCollectedAt": "2026-11-30T04:20:01.462200+00:00",
+      "starsCollectedAt": "2026-12-01T00:10:08.447610+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Formula One 06 para Windows, baseada na versão de PS2.",
@@ -6667,7 +6667,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:01.462200+00:00",
+        "checkedAt": "2026-12-01T00:10:08.447610+00:00",
         "head": "815555d708f49c1c45937664aee9520bc6cd3af7",
         "pushedAt": "2026-11-24T14:46:34Z",
         "archived": false,
@@ -6734,8 +6734,8 @@
           "url": "https://github.com/SamiEnazi/infamous2-port/blob/f59a19bca8b7ebde13e230c97c8515f207e101c3/README.md"
         }
       },
-      "stars": 312,
-      "starsCollectedAt": "2026-11-30T04:20:03.387841+00:00",
+      "stars": 315,
+      "starsCollectedAt": "2026-12-01T00:10:09.566500+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de inFAMOUS 2 para Windows / Linux, baseada na versão de PS3.",
@@ -6775,7 +6775,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:03.387841+00:00",
+        "checkedAt": "2026-12-01T00:10:09.566500+00:00",
         "head": "6794d91f6f9d0fc6280e5a7119a03b7abaff0b94",
         "pushedAt": "2026-11-23T19:39:44Z",
         "archived": false,
@@ -6843,7 +6843,7 @@
         }
       },
       "stars": 0,
-      "starsCollectedAt": "2026-11-30T04:20:05.786563+00:00",
+      "starsCollectedAt": "2026-12-01T00:10:11.165818+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Transformers (2004) para Windows / Linux, baseada na versão de PS2.",
@@ -6883,7 +6883,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:05.786563+00:00",
+        "checkedAt": "2026-12-01T00:10:11.165818+00:00",
         "head": "5f21a8235e737b4b99a74aa4cd6ac80ebccc597f",
         "pushedAt": "2026-11-14T12:57:42Z",
         "archived": false,
@@ -6951,7 +6951,7 @@
         }
       },
       "stars": 178,
-      "starsCollectedAt": "2026-11-30T04:20:07.866465+00:00",
+      "starsCollectedAt": "2026-12-01T00:10:12.637645+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Asura's Wrath para Windows / Linux, baseada na versão de PS3.",
@@ -6991,7 +6991,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:07.866465+00:00",
+        "checkedAt": "2026-12-01T00:10:12.637645+00:00",
         "head": "23b91aa9c271ed01e34f2ccec2a1b9b5d7691064",
         "pushedAt": "2026-11-26T20:05:01Z",
         "archived": false,
@@ -7057,8 +7057,8 @@
           "url": "https://github.com/PepperBelly01/AARoaS-XBERecomp/blob/ce343db3682f98df14a98d9631656e01bba5b060/README.md"
         }
       },
-      "stars": 19,
-      "starsCollectedAt": "2026-11-30T04:20:09.523570+00:00",
+      "stars": 20,
+      "starsCollectedAt": "2026-12-01T00:10:13.880888+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de America's Army: Rise of a Soldier para Windows, baseada na versão de Xbox.",
@@ -7098,7 +7098,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:09.523570+00:00",
+        "checkedAt": "2026-12-01T00:10:13.880888+00:00",
         "head": "b62e217a0a6a7240cc668382422e37a81a78e1a5",
         "pushedAt": "2026-11-19T01:29:50Z",
         "archived": false,
@@ -7164,8 +7164,8 @@
           "url": "https://github.com/hk21x/pgr2-recomp/blob/8bf09c946098db534399511fb25afb21aa047527/README.md"
         }
       },
-      "stars": 132,
-      "starsCollectedAt": "2026-11-30T04:20:11.233445+00:00",
+      "stars": 133,
+      "starsCollectedAt": "2026-12-01T00:10:15.255056+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Project Gotham Racing 2 para Windows, baseada na versão de Xbox.",
@@ -7205,7 +7205,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:11.233445+00:00",
+        "checkedAt": "2026-12-01T00:10:15.255056+00:00",
         "head": "4961f101cf546414b3c6bf0cc7c0716e4a9f5a04",
         "pushedAt": "2026-11-21T18:21:40Z",
         "archived": false,
@@ -7271,8 +7271,8 @@
           "url": "https://github.com/hk21x/pgr1-recomp/blob/b202663a59cab653d0119c12bfebb17df10f55c1/README.md"
         }
       },
-      "stars": 99,
-      "starsCollectedAt": "2026-11-30T04:20:12.947941+00:00",
+      "stars": 100,
+      "starsCollectedAt": "2026-12-01T00:10:16.932270+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Project Gotham Racing para Windows, baseada na versão de Xbox.",
@@ -7312,7 +7312,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:12.947941+00:00",
+        "checkedAt": "2026-12-01T00:10:16.932270+00:00",
         "head": "46b23572832410ac17d251975743898574a1edef",
         "pushedAt": "2026-11-21T15:16:52Z",
         "archived": false,
@@ -7379,8 +7379,8 @@
           "url": "https://github.com/irnutsmurt/Cubic.Heroes/blob/ca86f56aaa3e5a30f5ff830295e0a919f0fe562b/README.md"
         }
       },
-      "stars": 100,
-      "starsCollectedAt": "2026-11-30T04:20:16.345545+00:00",
+      "stars": 104,
+      "starsCollectedAt": "2026-12-01T00:10:18.531981+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de 3D Dot Game Heroes para Windows / Linux, baseada na versão de PS3.",
@@ -7420,7 +7420,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:16.345545+00:00",
+        "checkedAt": "2026-12-01T00:10:18.531981+00:00",
         "head": "19d116c1e493bc2e93ebe8158b8875635797329a",
         "pushedAt": "2026-11-29T00:29:35Z",
         "archived": false,
@@ -7488,8 +7488,8 @@
           "url": "https://github.com/Project-Holon/eidos/blob/2319b45ea75ed58bb72f10e82b80658a9d965986/README.md"
         }
       },
-      "stars": 143,
-      "starsCollectedAt": "2026-11-30T04:20:18.267907+00:00",
+      "stars": 145,
+      "starsCollectedAt": "2026-12-01T00:10:20.170221+00:00",
       "content": {
         "pt": {
           "summary": "Adaptação de Pokémon Black / White para Windows / Linux / macOS, baseada na versão de Nintendo DS.",
@@ -7529,9 +7529,9 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:18.267907+00:00",
-        "head": "d7c04b07f4fad453dfefcee6d5b770dce0c532f8",
-        "pushedAt": "2026-11-29T19:55:34Z",
+        "checkedAt": "2026-12-01T00:10:20.170221+00:00",
+        "head": "9855e3670e4a069283b09be62dd1d160ab51a73d",
+        "pushedAt": "2026-11-30T13:10:04Z",
         "archived": false,
         "latestRelease": {
           "tag": "v0.2.7",
@@ -7595,8 +7595,8 @@
           "url": "https://github.com/hk21x/007eon-recomp/blob/365ebc8506a57add812c6596f4d3b58ea963eb14/README.md"
         }
       },
-      "stars": 117,
-      "starsCollectedAt": "2026-11-30T04:20:20.045928+00:00",
+      "stars": 118,
+      "starsCollectedAt": "2026-12-01T00:10:21.492412+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de 007: Everything or Nothing para Windows, baseada na versão de Xbox.",
@@ -7636,7 +7636,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:20.045928+00:00",
+        "checkedAt": "2026-12-01T00:10:21.492412+00:00",
         "head": "365ebc8506a57add812c6596f4d3b58ea963eb14",
         "pushedAt": "2026-11-22T11:52:18Z",
         "archived": false,
@@ -7702,8 +7702,8 @@
           "url": "https://github.com/hk21x/juiced-recomp/blob/ac51514045753cb41422312db0dea67359c632b7/README.md"
         }
       },
-      "stars": 28,
-      "starsCollectedAt": "2026-11-30T04:20:21.861797+00:00",
+      "stars": 29,
+      "starsCollectedAt": "2026-12-01T00:10:22.792073+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de juiced recomp para Windows, baseada na versão de Xbox.",
@@ -7743,7 +7743,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:21.861797+00:00",
+        "checkedAt": "2026-12-01T00:10:22.792073+00:00",
         "head": "ac51514045753cb41422312db0dea67359c632b7",
         "pushedAt": "2026-11-21T12:46:32Z",
         "archived": false,
@@ -7805,8 +7805,8 @@
           "url": "https://github.com/hk21x/50cent-recomp/blob/fc3fc162b8d1a57de99e98eeef9246a8dee9d9db/README.md"
         }
       },
-      "stars": 36,
-      "starsCollectedAt": "2026-11-30T04:20:23.714016+00:00",
+      "stars": 37,
+      "starsCollectedAt": "2026-12-01T00:10:24.067577+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de 50cent recomp para Windows, baseada na versão de Xbox.",
@@ -7846,7 +7846,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:23.714016+00:00",
+        "checkedAt": "2026-12-01T00:10:24.067577+00:00",
         "head": "bdb2bea58976272bbd8b4d7a953581d93846b3b0",
         "pushedAt": "2026-11-25T18:47:24Z",
         "archived": false,
@@ -7913,7 +7913,7 @@
         }
       },
       "stars": 16,
-      "starsCollectedAt": "2026-11-30T04:20:25.421770+00:00",
+      "starsCollectedAt": "2026-12-01T00:10:25.295754+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de NHL 2K8 para Windows, baseada na versão de Xbox 360.",
@@ -7953,7 +7953,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:25.421770+00:00",
+        "checkedAt": "2026-12-01T00:10:25.295754+00:00",
         "head": "4ec9b92e3f51bef6c2eb068e4f3175b8a4cbd032",
         "pushedAt": "2026-11-07T05:34:24Z",
         "archived": false,
@@ -8016,8 +8016,8 @@
           "url": "https://github.com/Dimi-Sama/OrbitalsPCRecomp/blob/3bfcb3ca945f29829bb4c54594fdf530a6f9d713/README.md"
         }
       },
-      "stars": 137,
-      "starsCollectedAt": "2026-11-30T04:20:28.264833+00:00",
+      "stars": 147,
+      "starsCollectedAt": "2026-12-01T00:10:27.118110+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Liftoff — Orbitals PC para Windows / Linux, baseada na versão de Switch.",
@@ -8057,9 +8057,9 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:28.264833+00:00",
+        "checkedAt": "2026-12-01T00:10:27.118110+00:00",
         "head": "7dee7bdbc2ee2e79d377b3cb9d3dfea44803539d",
-        "pushedAt": "2026-11-30T03:15:10Z",
+        "pushedAt": "2026-11-30T18:48:49Z",
         "archived": false,
         "latestRelease": {
           "tag": "v0.1.6",
@@ -8122,7 +8122,7 @@
         }
       },
       "stars": 8,
-      "starsCollectedAt": "2026-11-30T04:20:30.102101+00:00",
+      "starsCollectedAt": "2026-12-01T00:10:28.543334+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de TLOTRTTARecomp para Windows / Linux / macOS, baseada na versão de PS2.",
@@ -8162,18 +8162,18 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:30.102101+00:00",
-        "head": "52e8e6d9922ccdb36eea855e08e9dda3f3f839f8",
-        "pushedAt": "2026-11-26T23:11:35Z",
+        "checkedAt": "2026-12-01T00:10:28.543334+00:00",
+        "head": "886c787d88621e0a105bc4d679b268658b9fb0d4",
+        "pushedAt": "2026-11-30T16:48:09Z",
         "archived": false,
         "latestRelease": {
-          "tag": "v0.1.4",
-          "url": "https://github.com/TheBozos/TLOTR_TTA_Recomp/releases/tag/v0.1.4",
-          "publishedAt": "2026-11-26T23:21:22Z",
+          "tag": "v0.1.6",
+          "url": "https://github.com/TheBozos/TLOTR_TTA_Recomp/releases/tag/v0.1.6",
+          "publishedAt": "2026-11-30T17:03:20Z",
           "prerelease": false,
           "hasDownload": true
         },
-        "documentationChanged": false
+        "documentationChanged": true
       }
     },
     {
@@ -8226,7 +8226,7 @@
         }
       },
       "stars": 3,
-      "starsCollectedAt": "2026-11-30T04:20:31.849400+00:00",
+      "starsCollectedAt": "2026-12-01T00:10:29.957348+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de OnimushaRecomp para Windows / Linux, baseada na versão de PS2.",
@@ -8266,14 +8266,14 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:31.849400+00:00",
-        "head": "2c98358af9b1c8ac9792df94c56c09d8846297ad",
-        "pushedAt": "2026-11-29T22:32:33Z",
+        "checkedAt": "2026-12-01T00:10:29.957348+00:00",
+        "head": "a60b45c71a522c3d7dde4ed1f927cc9032b2edc6",
+        "pushedAt": "2026-11-30T23:06:50Z",
         "archived": false,
         "latestRelease": {
-          "tag": "v0.3.0",
-          "url": "https://github.com/TheBozos/Onimusha_Recomp/releases/tag/v0.3.0",
-          "publishedAt": "2026-11-29T22:38:09Z",
+          "tag": "v0.3.1",
+          "url": "https://github.com/TheBozos/Onimusha_Recomp/releases/tag/v0.3.1",
+          "publishedAt": "2026-11-30T16:33:38Z",
           "prerelease": false,
           "hasDownload": true
         },
@@ -8329,7 +8329,7 @@
         }
       },
       "stars": 103,
-      "starsCollectedAt": "2026-11-30T04:20:33.913217+00:00",
+      "starsCollectedAt": "2026-12-01T00:10:31.258983+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de nightfire recomp para Windows, baseada na versão de Xbox.",
@@ -8369,7 +8369,7 @@
         }
       },
       "upstream": {
-        "checkedAt": "2026-11-30T04:20:33.913217+00:00",
+        "checkedAt": "2026-12-01T00:10:31.258983+00:00",
         "head": "ad748b532e5d7a0b4ad127cedf5b73bc31185699",
         "pushedAt": "2026-11-18T12:49:31Z",
         "archived": false,
@@ -8432,7 +8432,7 @@
         }
       },
       "stars": 0,
-      "starsCollectedAt": "2026-11-30T04:20:47.903981+00:00",
+      "starsCollectedAt": "2026-12-01T00:10:32.873331+00:00",
       "content": {
         "pt": {
           "summary": "Recompilação de Timeless Aether para Windows, baseada na versão de Switch.",
@@ -8470,8 +8470,22 @@
           ],
           "limitations": "Filtro por reglas sin ejecutar el juego. Las afirmaciones pueden ser incorrectas o antiguas; no se garantiza una campaña completa en tu PC."
         }
+      },
+      "upstream": {
+        "checkedAt": "2026-12-01T00:10:32.873331+00:00",
+        "head": "692cda22e40c83f00801669e88ac8d6f47818e5f",
+        "pushedAt": "2026-11-30T23:50:00Z",
+        "archived": false,
+        "latestRelease": {
+          "tag": "v0.1.1",
+          "url": "https://github.com/R0mulus001/Timeless-Aether/releases/tag/v0.1.1",
+          "publishedAt": "2026-11-30T03:45:55Z",
+          "prerelease": false,
+          "hasDownload": true
+        },
+        "documentationChanged": false
       }
     }
   ],
-  "updatedAt": "2026-11-30T04:17:57.872983+00:00"
+  "updatedAt": "2026-12-01T00:08:32.978623+00:00"
 }
