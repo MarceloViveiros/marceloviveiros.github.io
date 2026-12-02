@@ -1,14 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T00:08:32.978623+00:00",
+  "updatedAt": "2026-12-02T09:04:21.615978+00:00",
   "triage": {
     "ruleVersion": "documentary-v2",
     "reviewed": 20,
-    "added": 0,
+    "added": 1,
     "pending": 19,
     "outOfScope": 0
   },
   "projects": [
+    {
+      "repository": "retrogameworld/ForgottenSandsRecomp",
+      "github": "https://github.com/retrogameworld/ForgottenSandsRecomp",
+      "stars": 17,
+      "checkedAt": "2026-12-02T09:06:42.380752+00:00",
+      "evidenceUrl": "https://github.com/retrogameworld/ForgottenSandsRecomp/blob/549a3379ea41af723d6c0dc49a7c6a2e67860227/README.md"
+    },
+    {
+      "repository": "Duck912/xcde-ns2-recomp",
+      "github": "https://github.com/Duck912/xcde-ns2-recomp",
+      "stars": 17,
+      "checkedAt": "2026-12-02T09:06:40.764617+00:00",
+      "evidenceUrl": "https://github.com/Duck912/xcde-ns2-recomp/blob/63afb42235dfdf97eaa6dea01046b469712804d8/README.md"
+    },
+    {
+      "repository": "leoncon99/Spyro-Recomp-Trilogy",
+      "github": "https://github.com/leoncon99/Spyro-Recomp-Trilogy",
+      "stars": 27,
+      "checkedAt": "2026-12-02T09:06:34.585885+00:00",
+      "evidenceUrl": "https://github.com/leoncon99/Spyro-Recomp-Trilogy/blob/8d109ad2c5ef5d29758e67cfd34396aeb3cbde56/README.md"
+    },
+    {
+      "repository": "gustavomorinaga/project-vekta",
+      "github": "https://github.com/gustavomorinaga/project-vekta",
+      "stars": 128,
+      "checkedAt": "2026-12-02T09:06:23.808879+00:00",
+      "evidenceUrl": "https://github.com/gustavomorinaga/project-vekta/blob/99cd9e940e9a2843bd57d02b002e656f11341d0d/README.md"
+    },
     {
       "repository": "pedrohenrique505/relogio-esquisito",
       "github": "https://github.com/pedrohenrique505/relogio-esquisito",
@@ -330,34 +358,6 @@
       "stars": 0,
       "checkedAt": "2026-11-25T20:33:50.578488+00:00",
       "evidenceUrl": "https://github.com/owallzz/moonsprout/blob/f323a1346fd87b1d81da66cd04c29461455fd046/README.md"
-    },
-    {
-      "repository": "Atlantean98/Alien-Trilogy-Remastered",
-      "github": "https://github.com/Atlantean98/Alien-Trilogy-Remastered",
-      "stars": 7,
-      "checkedAt": "2026-11-25T20:33:45.078333+00:00",
-      "evidenceUrl": "https://github.com/Atlantean98/Alien-Trilogy-Remastered/blob/2c7ad6eebd48ba78e2ef4ef3b5b5c6230fe61a22/README.md"
-    },
-    {
-      "repository": "Petexy/Golden-Fist-Launcher",
-      "github": "https://github.com/Petexy/Golden-Fist-Launcher",
-      "stars": 163,
-      "checkedAt": "2026-11-25T20:33:37.497247+00:00",
-      "evidenceUrl": "https://github.com/Petexy/Golden-Fist-Launcher/blob/7db8a1cfc80534f6603ff8056d26aa47f872498b/README.md"
-    },
-    {
-      "repository": "lorransouzaaguiar/Digimon-World-4-Recomp",
-      "github": "https://github.com/lorransouzaaguiar/Digimon-World-4-Recomp",
-      "stars": 0,
-      "checkedAt": "2026-11-25T05:31:16.816464+00:00",
-      "evidenceUrl": "https://github.com/lorransouzaaguiar/Digimon-World-4-Recomp/blob/9f53bdd0bac0fa22b9b4fb4e1a4628df51d106c0/README.md"
-    },
-    {
-      "repository": "finalpantasy/star-road-recomp",
-      "github": "https://github.com/finalpantasy/star-road-recomp",
-      "stars": 0,
-      "checkedAt": "2026-11-24T21:17:11.758336+00:00",
-      "evidenceUrl": "https://github.com/finalpantasy/star-road-recomp/blob/6ad1440edddadbb77720384890a2bc02e818fc08/README.md"
     }
   ]
 }
