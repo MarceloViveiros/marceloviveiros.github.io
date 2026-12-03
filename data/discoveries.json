@@ -1,14 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T09:04:21.615978+00:00",
+  "updatedAt": "2026-12-03T13:28:02.609223+00:00",
   "triage": {
     "ruleVersion": "documentary-v2",
     "reviewed": 20,
-    "added": 1,
-    "pending": 19,
+    "added": 0,
+    "pending": 20,
     "outOfScope": 0
   },
   "projects": [
+    {
+      "repository": "datibrr/ae3-pc",
+      "github": "https://github.com/datibrr/ae3-pc",
+      "stars": 3,
+      "checkedAt": "2026-12-03T13:31:14.087561+00:00",
+      "evidenceUrl": "https://github.com/datibrr/ae3-pc/blob/21e9dc7ea0721c789bc262e1f664484bd91b8139/README.md"
+    },
     {
       "repository": "retrogameworld/ForgottenSandsRecomp",
       "github": "https://github.com/retrogameworld/ForgottenSandsRecomp",
@@ -351,13 +358,6 @@
       "stars": 99,
       "checkedAt": "2026-11-25T20:33:56.774736+00:00",
       "evidenceUrl": "https://github.com/victor-takai/rogue-galaxy-recomp/blob/cdb476d90f8079897857f781b7bab0fff1afa8d5/README.md"
-    },
-    {
-      "repository": "owallzz/moonsprout",
-      "github": "https://github.com/owallzz/moonsprout",
-      "stars": 0,
-      "checkedAt": "2026-11-25T20:33:50.578488+00:00",
-      "evidenceUrl": "https://github.com/owallzz/moonsprout/blob/f323a1346fd87b1d81da66cd04c29461455fd046/README.md"
     }
   ]
 }
