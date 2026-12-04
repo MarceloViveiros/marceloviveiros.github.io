@@ -1,14 +1,63 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T13:28:02.609223+00:00",
+  "updatedAt": "2026-12-04T11:36:33.853066+00:00",
   "triage": {
     "ruleVersion": "documentary-v2",
     "reviewed": 20,
-    "added": 0,
-    "pending": 20,
+    "added": 3,
+    "pending": 17,
     "outOfScope": 0
   },
   "projects": [
+    {
+      "repository": "boodyandmustafa-create/MOH-EuropeanAssault-PC-Port",
+      "github": "https://github.com/boodyandmustafa-create/MOH-EuropeanAssault-PC-Port",
+      "stars": 22,
+      "checkedAt": "2026-12-04T11:39:59.000738+00:00",
+      "evidenceUrl": "https://github.com/boodyandmustafa-create/MOH-EuropeanAssault-PC-Port/blob/1889981fee47126c49e94541387e33a184dc52bd/README.md"
+    },
+    {
+      "repository": "TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp",
+      "github": "https://github.com/TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp",
+      "stars": 0,
+      "checkedAt": "2026-12-04T11:39:56.294182+00:00",
+      "evidenceUrl": "https://github.com/TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp/blob/ce3dae4d2adc1ff64a36f4ad7371feec128be7a9/README.md"
+    },
+    {
+      "repository": "TheBozos/EyeToy_Recomp",
+      "github": "https://github.com/TheBozos/EyeToy_Recomp",
+      "stars": 0,
+      "checkedAt": "2026-12-04T11:39:54.520899+00:00",
+      "evidenceUrl": "https://github.com/TheBozos/EyeToy_Recomp/blob/b8dd3041c05266a6fa690c5aaa065432dfc4f571/README.md"
+    },
+    {
+      "repository": "samuelMadureira23/lbp-port",
+      "github": "https://github.com/samuelMadureira23/lbp-port",
+      "stars": 0,
+      "checkedAt": "2026-12-04T11:39:53.022745+00:00",
+      "evidenceUrl": "https://github.com/samuelMadureira23/lbp-port/blob/7c57fe5e4071f67ae49191f00b9ca935f9a237af/README.md"
+    },
+    {
+      "repository": "red-asphalt/red-asphalt-recomp",
+      "github": "https://github.com/red-asphalt/red-asphalt-recomp",
+      "stars": 0,
+      "checkedAt": "2026-12-04T11:39:51.220076+00:00",
+      "evidenceUrl": "https://github.com/red-asphalt/red-asphalt-recomp/blob/cf6cf7c47fb23456e0f14cfcbe36678d706e77fc/README.md"
+    },
+    {
+      "repository": "Lum3nPie/KingLifePC",
+      "github": "https://github.com/Lum3nPie/KingLifePC",
+      "stars": 1,
+      "checkedAt": "2026-12-04T11:39:43.871855+00:00",
+      "evidenceUrl": "https://github.com/Lum3nPie/KingLifePC/blob/6be07fc0854eed521bd3fb24f1d7aaa9d592594d/README.md"
+    },
+    {
+      "repository": "Open-Ape/ae3-decomp",
+      "github": "https://github.com/Open-Ape/ae3-decomp",
+      "stars": 7,
+      "checkedAt": "2026-12-04T11:39:30.458604+00:00",
+      "evidenceUrl": "https://github.com/Open-Ape/ae3-decomp/blob/d22d63eed22b3530455c0a4ecde17b2e053ecb49/README.md"
+    },
     {
       "repository": "datibrr/ae3-pc",
       "github": "https://github.com/datibrr/ae3-pc",
@@ -309,55 +358,6 @@
       "stars": 18,
       "checkedAt": "2026-11-26T20:16:05.105212+00:00",
       "evidenceUrl": "https://github.com/YodaMMM/NightfirePort/blob/0f061d67e7fd5ac89fdd1f0be6027a42bdb70e97/README.md"
-    },
-    {
-      "repository": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
-      "github": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
-      "stars": 51,
-      "checkedAt": "2026-11-26T20:16:02.356155+00:00",
-      "evidenceUrl": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp/blob/7817ccf496d20da62555c8e9af5963c0d1e07a4f/README.md"
-    },
-    {
-      "repository": "koaque/Metropolismania-PC",
-      "github": "https://github.com/koaque/Metropolismania-PC",
-      "stars": 10,
-      "checkedAt": "2026-11-26T05:09:00.854896+00:00",
-      "evidenceUrl": "https://github.com/koaque/Metropolismania-PC/blob/eaab5d76c9cb912aca38da52dbf9f8c5e49af426/README.md"
-    },
-    {
-      "repository": "k1gs/Drakengard1Recompile",
-      "github": "https://github.com/k1gs/Drakengard1Recompile",
-      "stars": 14,
-      "checkedAt": "2026-11-26T05:08:54.803257+00:00",
-      "evidenceUrl": "https://github.com/k1gs/Drakengard1Recompile/blob/72dfd53bfec6b106cb0c329d8392c2baa7cd51c8/README.md"
-    },
-    {
-      "repository": "Claudio5702/Cristalis",
-      "github": "https://github.com/Claudio5702/Cristalis",
-      "stars": 13,
-      "checkedAt": "2026-11-26T05:08:53.652414+00:00",
-      "evidenceUrl": "https://github.com/Claudio5702/Cristalis/blob/48b91cbfca58e222dda743c7d56cd433b3d5fa42/README.md"
-    },
-    {
-      "repository": "CaiusCodes/Perfect-Dark-XBLA-PC-Recomp",
-      "github": "https://github.com/CaiusCodes/Perfect-Dark-XBLA-PC-Recomp",
-      "stars": 59,
-      "checkedAt": "2026-11-26T05:08:52.537323+00:00",
-      "evidenceUrl": "https://github.com/CaiusCodes/Perfect-Dark-XBLA-PC-Recomp/blob/2b95958a4184ce01d7cd0b5d3a56503602788403/README.md"
-    },
-    {
-      "repository": "dea7hsmiless/Sakura-Wars-So-Long-My-Love-Rebloom",
-      "github": "https://github.com/dea7hsmiless/Sakura-Wars-So-Long-My-Love-Rebloom",
-      "stars": 3,
-      "checkedAt": "2026-11-26T05:08:42.737787+00:00",
-      "evidenceUrl": "https://github.com/dea7hsmiless/Sakura-Wars-So-Long-My-Love-Rebloom/blob/4ab794e67d62a999a165882d584604bdea0658dd/README.md"
-    },
-    {
-      "repository": "victor-takai/rogue-galaxy-recomp",
-      "github": "https://github.com/victor-takai/rogue-galaxy-recomp",
-      "stars": 99,
-      "checkedAt": "2026-11-25T20:33:56.774736+00:00",
-      "evidenceUrl": "https://github.com/victor-takai/rogue-galaxy-recomp/blob/cdb476d90f8079897857f781b7bab0fff1afa8d5/README.md"
     }
   ]
 }
