@@ -1,14 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T11:36:33.853066+00:00",
+  "updatedAt": "2026-12-05T04:25:25.881478+00:00",
   "triage": {
     "ruleVersion": "documentary-v2",
     "reviewed": 20,
-    "added": 3,
-    "pending": 17,
+    "added": 0,
+    "pending": 20,
     "outOfScope": 0
   },
   "projects": [
+    {
+      "repository": "CaiusCodes/Breakdown-Xbox-PC-Recomp",
+      "github": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp",
+      "stars": 0,
+      "checkedAt": "2026-12-05T04:27:52.448693+00:00",
+      "evidenceUrl": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp/blob/553f8d5a5272b7f427ff0fb7e45d011e705ebf99/README.md"
+    },
+    {
+      "repository": "theokyr/Project8Native",
+      "github": "https://github.com/theokyr/Project8Native",
+      "stars": 66,
+      "checkedAt": "2026-12-05T04:27:44.821144+00:00",
+      "evidenceUrl": "https://github.com/theokyr/Project8Native/blob/65cf6867cbce056c54112e2cf17c20630c278bd1/README.md"
+    },
     {
       "repository": "boodyandmustafa-create/MOH-EuropeanAssault-PC-Port",
       "github": "https://github.com/boodyandmustafa-create/MOH-EuropeanAssault-PC-Port",
@@ -344,20 +358,6 @@
       "stars": 66,
       "checkedAt": "2026-11-26T20:16:22.767081+00:00",
       "evidenceUrl": "https://github.com/N900x4/HauntingGround-Recomp-Project/blob/1db0f0ce71850e15b86faa16b7532212aedf0a02/README.md"
-    },
-    {
-      "repository": "zenit2893-cmyk/Call-of-Duty-3-PC-Editon",
-      "github": "https://github.com/zenit2893-cmyk/Call-of-Duty-3-PC-Editon",
-      "stars": 54,
-      "checkedAt": "2026-11-26T20:16:16.104173+00:00",
-      "evidenceUrl": "https://github.com/zenit2893-cmyk/Call-of-Duty-3-PC-Editon/blob/62ab3b08e4db1a5f21fb0c13b49d4a3ebd004812/README.md"
-    },
-    {
-      "repository": "YodaMMM/NightfirePort",
-      "github": "https://github.com/YodaMMM/NightfirePort",
-      "stars": 18,
-      "checkedAt": "2026-11-26T20:16:05.105212+00:00",
-      "evidenceUrl": "https://github.com/YodaMMM/NightfirePort/blob/0f061d67e7fd5ac89fdd1f0be6027a42bdb70e97/README.md"
     }
   ]
 }
