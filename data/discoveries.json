@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T04:25:25.881478+00:00",
+  "updatedAt": "2026-12-05T19:18:26.972335+00:00",
   "triage": {
     "ruleVersion": "documentary-v2",
     "reviewed": 20,
@@ -9,6 +9,34 @@
     "outOfScope": 0
   },
   "projects": [
+    {
+      "repository": "valentderah/totk-pc-recomp",
+      "github": "https://github.com/valentderah/totk-pc-recomp",
+      "stars": 8831,
+      "checkedAt": "2026-12-05T19:20:16.134096+00:00",
+      "evidenceUrl": "https://github.com/valentderah/totk-pc-recomp/blob/a08476d1d70f9b88148bf60b630d14201d849fcb/README.md"
+    },
+    {
+      "repository": "navasemanuel-lab/TSFP-XBE",
+      "github": "https://github.com/navasemanuel-lab/TSFP-XBE",
+      "stars": 16,
+      "checkedAt": "2026-12-05T19:20:08.353884+00:00",
+      "evidenceUrl": "https://github.com/navasemanuel-lab/TSFP-XBE/blob/39d0574990424a4fc2718ce9d5a546ea93edf9d2/README.md"
+    },
+    {
+      "repository": "Seamaster44/TekkenTagHD-ps3-Recomp",
+      "github": "https://github.com/Seamaster44/TekkenTagHD-ps3-Recomp",
+      "stars": 1,
+      "checkedAt": "2026-12-05T19:20:05.463376+00:00",
+      "evidenceUrl": "https://github.com/Seamaster44/TekkenTagHD-ps3-Recomp/blob/9d65fd20dbd1cd640258e61d40d6adfe596b82f6/README.md"
+    },
+    {
+      "repository": "ElGuslml/TBRBRecomp",
+      "github": "https://github.com/ElGuslml/TBRBRecomp",
+      "stars": 1,
+      "checkedAt": "2026-12-05T19:20:04.198306+00:00",
+      "evidenceUrl": "https://github.com/ElGuslml/TBRBRecomp/blob/d9a153dd0811c9112af277a61a32209054b45a09/README.md"
+    },
     {
       "repository": "CaiusCodes/Breakdown-Xbox-PC-Recomp",
       "github": "https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp",
@@ -330,34 +358,6 @@
       "stars": 29,
       "checkedAt": "2026-11-27T05:08:22.650735+00:00",
       "evidenceUrl": "https://github.com/samuelMadureira23/allstars-port/blob/0cf997ad334d96bbb803620d0eac9836a587f795/README.md"
-    },
-    {
-      "repository": "TheBozos/Amplitude_Recomp",
-      "github": "https://github.com/TheBozos/Amplitude_Recomp",
-      "stars": 0,
-      "checkedAt": "2026-11-27T05:08:19.772615+00:00",
-      "evidenceUrl": "https://github.com/TheBozos/Amplitude_Recomp/blob/1c9b7fc4111d3a6ef2c195257ffede7c2615861e/README.md"
-    },
-    {
-      "repository": "TheBozos/JC2_Recomp",
-      "github": "https://github.com/TheBozos/JC2_Recomp",
-      "stars": 1,
-      "checkedAt": "2026-11-27T05:08:15.009247+00:00",
-      "evidenceUrl": "https://github.com/TheBozos/JC2_Recomp/blob/d9859a5eeaed32f5250c31594d1b688ce8c5e8e7/README.md"
-    },
-    {
-      "repository": "raulzrrs/swsh-recomp",
-      "github": "https://github.com/raulzrrs/swsh-recomp",
-      "stars": 74,
-      "checkedAt": "2026-11-26T20:16:24.057408+00:00",
-      "evidenceUrl": "https://github.com/raulzrrs/swsh-recomp/blob/6cebc8b5d14cf633b422fd232e7e5be472dd8161/README.md"
-    },
-    {
-      "repository": "N900x4/HauntingGround-Recomp-Project",
-      "github": "https://github.com/N900x4/HauntingGround-Recomp-Project",
-      "stars": 66,
-      "checkedAt": "2026-11-26T20:16:22.767081+00:00",
-      "evidenceUrl": "https://github.com/N900x4/HauntingGround-Recomp-Project/blob/1db0f0ce71850e15b86faa16b7532212aedf0a02/README.md"
     }
   ]
 }
