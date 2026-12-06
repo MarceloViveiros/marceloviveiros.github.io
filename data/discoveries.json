@@ -1,14 +1,49 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T19:18:26.972335+00:00",
+  "updatedAt": "2026-12-06T04:00:14.234581+00:00",
   "triage": {
     "ruleVersion": "documentary-v2",
     "reviewed": 20,
-    "added": 0,
-    "pending": 20,
+    "added": 1,
+    "pending": 19,
     "outOfScope": 0
   },
   "projects": [
+    {
+      "repository": "TheBozos/VP2S_Recomp",
+      "github": "https://github.com/TheBozos/VP2S_Recomp",
+      "stars": 38,
+      "checkedAt": "2026-12-06T04:03:52.623140+00:00",
+      "evidenceUrl": "https://github.com/TheBozos/VP2S_Recomp/blob/c5dd9e825a07e1aa279dbed0763b12e853e9d4d0/README.md"
+    },
+    {
+      "repository": "KamiTK2/openNG2",
+      "github": "https://github.com/KamiTK2/openNG2",
+      "stars": 34,
+      "checkedAt": "2026-12-06T04:03:39.881766+00:00",
+      "evidenceUrl": "https://github.com/KamiTK2/openNG2/blob/3bee8b188d73d2e69d5b63b319cdc6ee322b0caa/README.md"
+    },
+    {
+      "repository": "Adolini1715/Concrete-Jungle-PC",
+      "github": "https://github.com/Adolini1715/Concrete-Jungle-PC",
+      "stars": 59,
+      "checkedAt": "2026-12-06T04:03:36.112128+00:00",
+      "evidenceUrl": "https://github.com/Adolini1715/Concrete-Jungle-PC/blob/ad4e5ae2e9d81d45acd6296cd3b307d16673fd28/README.md"
+    },
+    {
+      "repository": "Re-TeRo17/ratchet-tod-recomp",
+      "github": "https://github.com/Re-TeRo17/ratchet-tod-recomp",
+      "stars": 191,
+      "checkedAt": "2026-12-06T04:03:34.313528+00:00",
+      "evidenceUrl": "https://github.com/Re-TeRo17/ratchet-tod-recomp/blob/6e6227841decc805b5dc551c256d3d501b66e425/README.md"
+    },
+    {
+      "repository": "paralhama/crash-nitro-kart-pc",
+      "github": "https://github.com/paralhama/crash-nitro-kart-pc",
+      "stars": 1,
+      "checkedAt": "2026-12-06T04:03:30.480411+00:00",
+      "evidenceUrl": "https://github.com/paralhama/crash-nitro-kart-pc/blob/e1920865e39d0b80417273e0520120b4a01bbf9f/README.md"
+    },
     {
       "repository": "valentderah/totk-pc-recomp",
       "github": "https://github.com/valentderah/totk-pc-recomp",
@@ -323,41 +358,6 @@
       "stars": 50,
       "checkedAt": "2026-11-28T04:50:28.073875+00:00",
       "evidenceUrl": "https://github.com/sneid1/ratchet3-pc-remaster/blob/5bc2b1279bd555019c74d8a5bcdba9d3dd57e622/README.md"
-    },
-    {
-      "repository": "Vnnc1/gow-native-pc",
-      "github": "https://github.com/Vnnc1/gow-native-pc",
-      "stars": 287,
-      "checkedAt": "2026-11-27T20:03:10.447063+00:00",
-      "evidenceUrl": "https://github.com/Vnnc1/gow-native-pc/blob/4152d910a67564436db94f4c1b23f7ec4afce9db/README.md"
-    },
-    {
-      "repository": "jakehasemeyer/joy-ride-turbo-recompiled",
-      "github": "https://github.com/jakehasemeyer/joy-ride-turbo-recompiled",
-      "stars": 0,
-      "checkedAt": "2026-11-27T20:02:55.537879+00:00",
-      "evidenceUrl": "https://github.com/jakehasemeyer/joy-ride-turbo-recompiled/blob/c284cbbc671b20a8b2fe1d6c78edcaef64c9a87c/README.md"
-    },
-    {
-      "repository": "dreamsofdecay/shadowman2-recomp",
-      "github": "https://github.com/dreamsofdecay/shadowman2-recomp",
-      "stars": 1,
-      "checkedAt": "2026-11-27T20:02:51.493268+00:00",
-      "evidenceUrl": "https://github.com/dreamsofdecay/shadowman2-recomp/blob/a7ff4f66b230a9cf1cc9d395f9469c7a29b06375/README.md"
-    },
-    {
-      "repository": "TekRantGaming/whopping-recompilation-collection",
-      "github": "https://github.com/TekRantGaming/whopping-recompilation-collection",
-      "stars": 16,
-      "checkedAt": "2026-11-27T05:08:24.105322+00:00",
-      "evidenceUrl": "https://github.com/TekRantGaming/whopping-recompilation-collection/blob/9aea60276999a4a201112b74d24cdfaa68d98382/README.md"
-    },
-    {
-      "repository": "samuelMadureira23/allstars-port",
-      "github": "https://github.com/samuelMadureira23/allstars-port",
-      "stars": 29,
-      "checkedAt": "2026-11-27T05:08:22.650735+00:00",
-      "evidenceUrl": "https://github.com/samuelMadureira23/allstars-port/blob/0cf997ad334d96bbb803620d0eac9836a587f795/README.md"
     }
   ]
 }
