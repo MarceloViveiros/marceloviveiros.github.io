@@ -1,14 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T04:00:14.234581+00:00",
+  "updatedAt": "2026-12-06T19:19:57.912284+00:00",
   "triage": {
     "ruleVersion": "documentary-v2",
     "reviewed": 20,
-    "added": 1,
-    "pending": 19,
+    "added": 0,
+    "pending": 20,
     "outOfScope": 0
   },
   "projects": [
+    {
+      "repository": "MateoEscobar/TW-Recomp",
+      "github": "https://github.com/MateoEscobar/TW-Recomp",
+      "stars": 4,
+      "checkedAt": "2026-12-06T19:21:59.499906+00:00",
+      "evidenceUrl": "https://github.com/MateoEscobar/TW-Recomp/blob/45a4baa1cad7a315cf09e7825d05ced7c9ac690f/README.md"
+    },
+    {
+      "repository": "LasVola/hauntingground-recomp",
+      "github": "https://github.com/LasVola/hauntingground-recomp",
+      "stars": 4,
+      "checkedAt": "2026-12-06T19:21:58.191262+00:00",
+      "evidenceUrl": "https://github.com/LasVola/hauntingground-recomp/blob/85e49ffaa0f580ff86379d044a0bcf16cc4a2445/README.md"
+    },
+    {
+      "repository": "vs-sr-dev/pc-dynastywarriors2",
+      "github": "https://github.com/vs-sr-dev/pc-dynastywarriors2",
+      "stars": 3,
+      "checkedAt": "2026-12-06T19:21:54.881113+00:00",
+      "evidenceUrl": "https://github.com/vs-sr-dev/pc-dynastywarriors2/blob/c99c207f837839b271b552b4896febf817a12a53/README.md"
+    },
+    {
+      "repository": "LeandroSSB/moh-vanguard-recomp",
+      "github": "https://github.com/LeandroSSB/moh-vanguard-recomp",
+      "stars": 11,
+      "checkedAt": "2026-12-06T19:21:53.861917+00:00",
+      "evidenceUrl": "https://github.com/LeandroSSB/moh-vanguard-recomp/blob/0c2f6dba8731c497fbe615b24ae878bad1cc417c/README.md"
+    },
     {
       "repository": "TheBozos/VP2S_Recomp",
       "github": "https://github.com/TheBozos/VP2S_Recomp",
@@ -330,34 +358,6 @@
       "stars": 25,
       "checkedAt": "2026-11-28T04:50:46.451257+00:00",
       "evidenceUrl": "https://github.com/8bitninja64/TenchuZ-PC/blob/653b003b54acb65c8b509f6fb1b0a7f11a38ba22/README.md"
-    },
-    {
-      "repository": "tsapZ/SSARecomp",
-      "github": "https://github.com/tsapZ/SSARecomp",
-      "stars": 9,
-      "checkedAt": "2026-11-28T04:50:43.220124+00:00",
-      "evidenceUrl": "https://github.com/tsapZ/SSARecomp/blob/f48977c848a42b0545b26b4a6c31978457d06a19/README.md"
-    },
-    {
-      "repository": "TekRantGaming/angry-birds-re-hatched-collection",
-      "github": "https://github.com/TekRantGaming/angry-birds-re-hatched-collection",
-      "stars": 39,
-      "checkedAt": "2026-11-28T04:50:36.064338+00:00",
-      "evidenceUrl": "https://github.com/TekRantGaming/angry-birds-re-hatched-collection/blob/5738c41ca9c6b930efe2383b93cf47103e8d121f/README.md"
-    },
-    {
-      "repository": "xenosagaport/xenosaga-trilogy-port",
-      "github": "https://github.com/xenosagaport/xenosaga-trilogy-port",
-      "stars": 1,
-      "checkedAt": "2026-11-28T04:50:31.094202+00:00",
-      "evidenceUrl": "https://github.com/xenosagaport/xenosaga-trilogy-port/blob/08e34744c2369175b9defe039c030673aa18c819/README.md"
-    },
-    {
-      "repository": "sneid1/ratchet3-pc-remaster",
-      "github": "https://github.com/sneid1/ratchet3-pc-remaster",
-      "stars": 50,
-      "checkedAt": "2026-11-28T04:50:28.073875+00:00",
-      "evidenceUrl": "https://github.com/sneid1/ratchet3-pc-remaster/blob/5bc2b1279bd555019c74d8a5bcdba9d3dd57e622/README.md"
     }
   ]
 }
