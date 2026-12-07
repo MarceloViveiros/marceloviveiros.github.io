@@ -1,14 +1,56 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T19:19:57.912284+00:00",
+  "updatedAt": "2026-12-07T04:19:46.741667+00:00",
   "triage": {
     "ruleVersion": "documentary-v2",
     "reviewed": 20,
     "added": 0,
-    "pending": 20,
+    "pending": 19,
     "outOfScope": 0
   },
   "projects": [
+    {
+      "repository": "denzi-gh/crashwoc-nuworld",
+      "github": "https://github.com/denzi-gh/crashwoc-nuworld",
+      "stars": 114,
+      "checkedAt": "2026-12-07T04:21:48.718634+00:00",
+      "evidenceUrl": "https://github.com/denzi-gh/crashwoc-nuworld/blob/20347e7314f76f5d53e35d8e37be8eb28910c520/README.md"
+    },
+    {
+      "repository": "tsapZ/SuperChargersRecomp",
+      "github": "https://github.com/tsapZ/SuperChargersRecomp",
+      "stars": 4,
+      "checkedAt": "2026-12-07T04:21:40.505578+00:00",
+      "evidenceUrl": "https://github.com/tsapZ/SuperChargersRecomp/blob/2abfd212fab04aa1b90804998b6cfeb716b61cd4/README.md"
+    },
+    {
+      "repository": "tsapZ/GiantsRecomp",
+      "github": "https://github.com/tsapZ/GiantsRecomp",
+      "stars": 4,
+      "checkedAt": "2026-12-07T04:21:39.178351+00:00",
+      "evidenceUrl": "https://github.com/tsapZ/GiantsRecomp/blob/50d78e9c4f980e222d850efdba0f328ab9bab79b/README.md"
+    },
+    {
+      "repository": "PS2recomp-swiss-team/tekken4-recomp",
+      "github": "https://github.com/PS2recomp-swiss-team/tekken4-recomp",
+      "stars": 3,
+      "checkedAt": "2026-12-07T04:21:36.765825+00:00",
+      "evidenceUrl": "https://github.com/PS2recomp-swiss-team/tekken4-recomp/blob/696098dd875b3f47c7e91a4854bdd769a0545ffb/README.md"
+    },
+    {
+      "repository": "tsapZ/TrapTeamRecomp",
+      "github": "https://github.com/tsapZ/TrapTeamRecomp",
+      "stars": 5,
+      "checkedAt": "2026-12-07T04:21:35.447361+00:00",
+      "evidenceUrl": "https://github.com/tsapZ/TrapTeamRecomp/blob/e93be6d25edb3c4f3d2d9941f6907ca94daac70c/README.md"
+    },
+    {
+      "repository": "azhvibes/reliberty",
+      "github": "https://github.com/azhvibes/reliberty",
+      "stars": 30,
+      "checkedAt": "2026-12-07T04:21:26.435636+00:00",
+      "evidenceUrl": "https://github.com/azhvibes/reliberty/blob/21bf26726296df7923e637eb6845ca6ce8ece304/README.md"
+    },
     {
       "repository": "MateoEscobar/TW-Recomp",
       "github": "https://github.com/MateoEscobar/TW-Recomp",
@@ -316,48 +358,6 @@
       "stars": 3,
       "checkedAt": "2026-11-29T03:50:16.483715+00:00",
       "evidenceUrl": "https://github.com/coasterpop/Project-GeoFortress/blob/0b5e0b172fec63618210595d92db4fd860c6e68b/README.md"
-    },
-    {
-      "repository": "Arboff/GoW2-Recomp",
-      "github": "https://github.com/Arboff/GoW2-Recomp",
-      "stars": 3,
-      "checkedAt": "2026-11-29T03:50:15.391897+00:00",
-      "evidenceUrl": "https://github.com/Arboff/GoW2-Recomp/blob/48a41c4f1e8805ac81de8bc18f451524e3c39f37/README.md"
-    },
-    {
-      "repository": "GamebreakerDev/Gamebreaker",
-      "github": "https://github.com/GamebreakerDev/Gamebreaker",
-      "stars": 2,
-      "checkedAt": "2026-11-28T19:02:39.359287+00:00",
-      "evidenceUrl": "https://github.com/GamebreakerDev/Gamebreaker/blob/8611869b7c6059ede399646bbd3c56e11876420b/README.md"
-    },
-    {
-      "repository": "yassinsolim/mw3-recomp",
-      "github": "https://github.com/yassinsolim/mw3-recomp",
-      "stars": 25,
-      "checkedAt": "2026-11-28T19:02:29.120533+00:00",
-      "evidenceUrl": "https://github.com/yassinsolim/mw3-recomp/blob/81f61c1c3dc70746ea5100569f95ec5797625c7b/README.md"
-    },
-    {
-      "repository": "danielalves96/gow-pc-port",
-      "github": "https://github.com/danielalves96/gow-pc-port",
-      "stars": 224,
-      "checkedAt": "2026-11-28T04:50:56.427886+00:00",
-      "evidenceUrl": "https://github.com/danielalves96/gow-pc-port/blob/adebc00e69d4395318c94523f345b26c7daf3451/README.md"
-    },
-    {
-      "repository": "Astrr00/BloodbornePC",
-      "github": "https://github.com/Astrr00/BloodbornePC",
-      "stars": 3,
-      "checkedAt": "2026-11-28T04:50:47.994911+00:00",
-      "evidenceUrl": "https://github.com/Astrr00/BloodbornePC/blob/802e3f2bf2e38e71da0a46362ae4510a429f7213/README.md"
-    },
-    {
-      "repository": "8bitninja64/TenchuZ-PC",
-      "github": "https://github.com/8bitninja64/TenchuZ-PC",
-      "stars": 25,
-      "checkedAt": "2026-11-28T04:50:46.451257+00:00",
-      "evidenceUrl": "https://github.com/8bitninja64/TenchuZ-PC/blob/653b003b54acb65c8b509f6fb1b0a7f11a38ba22/README.md"
     }
   ]
 }
