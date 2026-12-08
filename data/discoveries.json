@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T04:19:46.741667+00:00",
+  "updatedAt": "2026-12-08T00:35:00.063172+00:00",
   "triage": {
     "ruleVersion": "documentary-v2",
     "reviewed": 20,
@@ -9,6 +9,13 @@
     "outOfScope": 0
   },
   "projects": [
+    {
+      "repository": "PotatoRecomp/Tekken6-XEXRecomp",
+      "github": "https://github.com/PotatoRecomp/Tekken6-XEXRecomp",
+      "stars": 5,
+      "checkedAt": "2026-12-08T00:37:13.014515+00:00",
+      "evidenceUrl": "https://github.com/PotatoRecomp/Tekken6-XEXRecomp/blob/eef342a3f8f59851aa9ab753a58f534b759684d2/README.md"
+    },
     {
       "repository": "denzi-gh/crashwoc-nuworld",
       "github": "https://github.com/denzi-gh/crashwoc-nuworld",
@@ -351,13 +358,6 @@
       "stars": 1,
       "checkedAt": "2026-11-29T03:50:18.631893+00:00",
       "evidenceUrl": "https://github.com/ohackercego/fate-UC-recomp/blob/62e266571e6af07df5f905f996b8e52c172c9fb8/README.md"
-    },
-    {
-      "repository": "coasterpop/Project-GeoFortress",
-      "github": "https://github.com/coasterpop/Project-GeoFortress",
-      "stars": 3,
-      "checkedAt": "2026-11-29T03:50:16.483715+00:00",
-      "evidenceUrl": "https://github.com/coasterpop/Project-GeoFortress/blob/0b5e0b172fec63618210595d92db4fd860c6e68b/README.md"
     }
   ]
 }
