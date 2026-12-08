@@ -1,14 +1,35 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T00:35:00.063172+00:00",
+  "updatedAt": "2026-12-08T22:28:02.271084+00:00",
   "triage": {
     "ruleVersion": "documentary-v2",
     "reviewed": 20,
     "added": 0,
-    "pending": 19,
+    "pending": 20,
     "outOfScope": 0
   },
   "projects": [
+    {
+      "repository": "8bitninja64/The-Punisher-Uncensored-Recomped",
+      "github": "https://github.com/8bitninja64/The-Punisher-Uncensored-Recomped",
+      "stars": 3,
+      "checkedAt": "2026-12-08T22:31:46.679148+00:00",
+      "evidenceUrl": "https://github.com/8bitninja64/The-Punisher-Uncensored-Recomped/blob/2a49846b469190b0393b1c31113ed34b29df0f38/README.md"
+    },
+    {
+      "repository": "HAB3X/OpenOutbreak",
+      "github": "https://github.com/HAB3X/OpenOutbreak",
+      "stars": 5,
+      "checkedAt": "2026-12-08T22:31:44.576564+00:00",
+      "evidenceUrl": "https://github.com/HAB3X/OpenOutbreak/blob/38a5c5b7e44eaaea3960104e76c4244dee04adbe/README.md"
+    },
+    {
+      "repository": "conongnang/totk-sw2-recomp",
+      "github": "https://github.com/conongnang/totk-sw2-recomp",
+      "stars": 16,
+      "checkedAt": "2026-12-08T22:31:33.951387+00:00",
+      "evidenceUrl": "https://github.com/conongnang/totk-sw2-recomp/blob/6b89c624220331e42ec22d747ec35c51a7fe7809/README.md"
+    },
     {
       "repository": "PotatoRecomp/Tekken6-XEXRecomp",
       "github": "https://github.com/PotatoRecomp/Tekken6-XEXRecomp",
@@ -337,27 +358,6 @@
       "stars": 110,
       "checkedAt": "2026-11-29T19:20:28.441464+00:00",
       "evidenceUrl": "https://github.com/gminustwo/mgs-snakes/blob/dec3ecb732a76b2b77bc17a94c5caa2614cb31f8/README.md"
-    },
-    {
-      "repository": "TheBozos/Steambot_Chronicles_Recomp",
-      "github": "https://github.com/TheBozos/Steambot_Chronicles_Recomp",
-      "stars": 0,
-      "checkedAt": "2026-11-29T03:50:23.061719+00:00",
-      "evidenceUrl": "https://github.com/TheBozos/Steambot_Chronicles_Recomp/blob/6a95e8250d1312b6e588e5b0e20c3786c4fae566/README.md"
-    },
-    {
-      "repository": "UniversalQuacks/TwilightEclipse",
-      "github": "https://github.com/UniversalQuacks/TwilightEclipse",
-      "stars": 1,
-      "checkedAt": "2026-11-29T03:50:19.897026+00:00",
-      "evidenceUrl": "https://github.com/UniversalQuacks/TwilightEclipse/blob/0672a14c1931b77860e624bd9009e8630ff789a8/README.md"
-    },
-    {
-      "repository": "ohackercego/fate-UC-recomp",
-      "github": "https://github.com/ohackercego/fate-UC-recomp",
-      "stars": 1,
-      "checkedAt": "2026-11-29T03:50:18.631893+00:00",
-      "evidenceUrl": "https://github.com/ohackercego/fate-UC-recomp/blob/62e266571e6af07df5f905f996b8e52c172c9fb8/README.md"
     }
   ]
 }
