@@ -173,6 +173,40 @@
           "cons": []
         }
       }
+    },
+    {
+      "id": "007-first-light",
+      "game": "007 First Light",
+      "platform": "PC",
+      "progress": "completed",
+      "score": 8.5,
+      "reviewedAt": "2026-12-13",
+      "videoId": "BBVJWNFA9Nw",
+      "image": {
+        "url": "assets/reviews/007-first-light.jpg",
+        "kind": "reference",
+        "source": "https://store.steampowered.com/app/3768760/007_First_Light/"
+      },
+      "content": {
+        "pt": {
+          "summary": "Zerei em cerca de 14 horas. Cada missão parece um filme do 007, com história muito boa e liberdade para resolver tudo do seu jeito. As engasgadas e o preço cheio seguram a nota.",
+          "opinion": "Gráficos\nO jogo é muito bonito, e dá pra ver que teve investimento. Tudo é muito bem feito, e a abertura no estilo dos filmes fecha o clima.\n\nDesempenho\nAqui está o ponto fraco. No meu PC (AMD Ryzen 5 5600X, NVIDIA GeForce RTX 3060 Ti e 16 GB de RAM), o jogo deu engasgadas bem estranhas em alguns momentos, às vezes em lugares nada a ver e até em cutscene.\n\nHistória\nMuito boa e muito bem escrita. Cada missão parece um filme do 007: ação, espionagem e reviravolta. Fazia bastante tempo que eu não jogava um jogo de história assim.\n\nJogabilidade\nMuito legal. Dá pra resolver as missões de vários jeitos: no stealth, na bala ou na porrada, que é mais difícil e normalmente falha. Fui variando durante o jogo todo e me diverti em todos os estilos.\n\nDificuldade\nNa medida certa, com um pico na luta final, que me deu bastante trabalho.\n\nTempo de jogo\nCerca de 14 horas para zerar. Você joga, joga, nem vê o tempo passar e ainda fica com vontade de jogar mais.\n\nÁudio\nA trilha sonora é muito boa e tem a cara dos filmes.\n\nPra quem eu recomendo\nPrincipalmente pra quem curte o 007 e gosta dos filmes, mas também pra quem gosta de jogo de ação e espionagem com boa história.\n\nCompensa comprar?\nSim, em promoção. O preço cheio é meio pesado, mas já vi o jogo pela metade do preço, e aí vale muito a pena.\n\nNota final\n8,5/10. Eu estava meio assim de jogar e me surpreendi: é um jogo incrível. As engasgadas e o preço cheio seguram a nota.",
+          "pros": [],
+          "cons": []
+        },
+        "en": {
+          "summary": "I finished it in about 14 hours. Every mission feels like a 007 movie, with a very good story and the freedom to solve things your way. The stutters and the full price hold the score back.",
+          "opinion": "Graphics\nThe game looks great, and you can tell there was real investment behind it. Everything is very well made, and the opening in the style of the movies seals the mood.\n\nPerformance\nThis is the weak spot. On my PC (AMD Ryzen 5 5600X, NVIDIA GeForce RTX 3060 Ti and 16 GB of RAM), the game had some really odd stutters at times, sometimes in places that made no sense and even in cutscenes.\n\nStory\nVery good and very well written. Every mission feels like a 007 movie: action, espionage and twists. It had been a long time since I last played a story-driven game like this.\n\nGameplay\nReally fun. You can solve missions in several ways: with stealth, with guns or with your fists, which is harder and usually fails. I mixed it up throughout the game and enjoyed every style.\n\nDifficulty\nJust right, with a spike in the final fight, which gave me a lot of trouble.\n\nLength\nAbout 14 hours to finish. You play and play without noticing the time go by, and you still want more.\n\nAudio\nThe soundtrack is very good and sounds just like the movies.\n\nWho I recommend it to\nMostly people who like 007 and enjoy the movies, but also anyone into action and espionage games with a good story.\n\nIs it worth buying?\nYes, on sale. The full price is a bit steep, but I have seen it at half price, and then it is really worth it.\n\nFinal score\n8.5/10. I was on the fence about playing it and it surprised me: it is an incredible game. The stutters and the full price hold the score back.",
+          "pros": [],
+          "cons": []
+        },
+        "es": {
+          "summary": "Lo terminé en unas 14 horas. Cada misión parece una película del 007, con una historia muy buena y libertad para resolver todo a tu manera. Los tirones y el precio completo limitan la nota.",
+          "opinion": "Gráficos\nEl juego es muy bonito, y se nota que hubo inversión. Todo está muy bien hecho, y la apertura al estilo de las películas redondea el ambiente.\n\nRendimiento\nAquí está el punto débil. En mi PC (AMD Ryzen 5 5600X, NVIDIA GeForce RTX 3060 Ti y 16 GB de RAM), el juego dio tirones muy raros en algunos momentos, a veces en lugares sin sentido y hasta en cinemáticas.\n\nHistoria\nMuy buena y muy bien escrita. Cada misión parece una película del 007: acción, espionaje y giros. Hacía bastante tiempo que no jugaba un juego de historia así.\n\nJugabilidad\nMuy divertida. Puedes resolver las misiones de varias formas: con sigilo, a tiros o a golpes, que es más difícil y normalmente falla. Fui variando durante todo el juego y me divertí con todos los estilos.\n\nDificultad\nEn su punto justo, con un pico en la pelea final, que me dio bastante trabajo.\n\nDuración\nUnas 14 horas para terminarlo. Juegas y juegas sin notar el paso del tiempo, y aun así te quedas con ganas de más.\n\nAudio\nLa banda sonora es muy buena y suena a las películas.\n\nA quién se lo recomiendo\nSobre todo a quien le guste el 007 y disfrute de las películas, pero también a quien le gusten los juegos de acción y espionaje con buena historia.\n\n¿Vale la pena comprarlo?\nSí, en oferta. El precio completo es algo alto, pero ya lo he visto a mitad de precio, y ahí vale mucho la pena.\n\nNota final\n8,5/10. Dudaba si jugarlo y me sorprendió: es un juego increíble. Los tirones y el precio completo limitan la nota.",
+          "pros": [],
+          "cons": []
+        }
+      }
     }
   ]
 }
