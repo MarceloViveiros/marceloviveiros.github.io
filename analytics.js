@@ -47,7 +47,7 @@
   const language=copy[lang()]?lang():'pt',c=copy[language];
   const node=(tag,text)=>{const n=document.createElement(tag);if(text)n.textContent=text;return n;};
   banner.replaceChildren();banner.setAttribute('aria-label',c.title);
-  const heading=node('h2',c.title),body=node('p',c.body),link=node('a',c.privacy);link.href='privacidade.html?lang='+language;
+  const heading=node('h2',c.title),body=node('p',c.body),link=node('a',c.privacy);link.href='privacidade.html';
   const actions=node('div');actions.className='analytics-actions';
   for(const [value,label]of[['granted',c.yes],['denied',c.no]]){const button=node('button',label);button.type='button';button.onclick=()=>choose(value);actions.append(button);}
   banner.append(heading,body,link,actions);settings.textContent=c.settings;
