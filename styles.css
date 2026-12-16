@@ -140,3 +140,4 @@ section{padding:clamp(44px,6vw,76px) 0}
 .analytics-settings{flex-basis:100%;text-align:left;background:none;border:0;padding:10px 0;color:var(--soft);font:400 14px Nunito,sans-serif;text-decoration:underline;cursor:pointer;max-width:var(--wrap);margin:0 auto;display:block;width:100%;padding-inline:var(--gut)}
 @media(max-width:960px){.review-top .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:620px){.only-wide{display:none}.read p,.read li{font-size:16.5px}.read .intro{font-size:18.5px}.verdict .score{font-size:46px}.foot .wrap{gap:20px 36px}.foot .wrap>div{flex-basis:100%}.guide-body{padding-top:20px}}
+.hero .follow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:340px}.hero .follow .btn{justify-content:center}
